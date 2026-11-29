@@ -19,6 +19,11 @@ const BROWSER_UA =
 
 const ALLOWED_HOSTS = new Set(["substack.com", "averageabidall.substack.com"]);
 
+// Not a page. GET would otherwise be 405 ("Blocked due to other 4xx" in Search Console).
+export function GET() {
+  return new Response(null, { status: 404 });
+}
+
 export async function POST(req: Request) {
   const secret = process.env.PROXY_SECRET;
   if (!secret || req.headers.get("x-proxy-secret") !== secret) {

@@ -52,7 +52,7 @@ function parsePrefsBody(body: unknown): DigestPrefs {
 export async function GET(req: NextRequest) {
   const email = req.nextUrl.searchParams.get("email") || ""
   if (!email.trim()) {
-    return NextResponse.json({ error: "email required" }, { status: 400 })
+    return new NextResponse(null, { status: 404 })
   }
   const seeker = await findSeeker(email)
   if (!seeker) {
