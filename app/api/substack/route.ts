@@ -2,8 +2,7 @@
 //
 // Substack (Cloudflare) blocks GitHub Actions IP ranges with a 403, but accepts
 // requests from some app-host egress. So the digest runs on GitHub Actions and
-// sends only its Substack calls through here (Vercel today, Cloudflare Workers
-// after cutover).
+// sends only its Substack calls through here (Cloudflare Workers).
 //
 // The session cookie lives in host secrets (SUBSTACK_SID) and never leaves this function.
 //

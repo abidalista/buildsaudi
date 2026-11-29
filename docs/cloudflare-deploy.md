@@ -1,6 +1,6 @@
 # Deploy BuildSaudi to Cloudflare Workers
 
-This repo builds and runs on Cloudflare Workers via `@opennextjs/cloudflare`. Do not delete the Vercel project. Custom domains `buildsaudi.co` and `www` are attached by the deploy workflow when the zone is on the same Cloudflare account (it already uses Cloudflare nameservers).
+This repo builds and runs on Cloudflare Workers via `@opennextjs/cloudflare`. Production is the Worker, not Vercel. Custom domains `buildsaudi.co` and `www` are attached by the deploy workflow when the zone is on the same Cloudflare account (it already uses Cloudflare nameservers).
 
 `@opennextjs/cloudflare` 1.20.16+ requires Next.js `>=16.4.5` (Nov 2026 security floor). This app is on Next `16.4.6`.
 
@@ -17,7 +17,7 @@ Repo secrets (`abidalista/buildsaudi` → Settings → Secrets and variables →
 | `AIRTABLE_API_KEY` | for API routes | already used by scraper/digest workflows |
 | `AIRTABLE_BASE_ID` | for API routes | already used by scraper/digest workflows |
 | `PROXY_SECRET` | for `/api/substack` | already used by weekly-digest |
-| `SUBSTACK_SID` | for `/api/substack` | previously a Vercel env; GitHub may not have it |
+| `SUBSTACK_SID` | for `/api/substack` | GitHub secret |
 | `PREFERENCES_SECRET` | optional | falls back to `AIRTABLE_API_KEY` |
 | `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN` | optional | inlined at **build** time |
 
@@ -71,7 +71,7 @@ Worker-only compile (CI):
 npx opennextjs-cloudflare build
 ```
 
-After deploy, the app is at `https://buildsaudi.<your-subdomain>.workers.dev`. Leave `buildsaudi.co` on Vercel until you are ready to point the zone at this Worker.
+After deploy, the app is at `https://buildsaudi.<your-subdomain>.workers.dev` and at `https://buildsaudi.co` once the Worker route is attached.
 
 ## Env vars
 
@@ -84,11 +84,11 @@ After deploy, the app is at `https://buildsaudi.<your-subdomain>.workers.dev`. L
 | `PREFERENCES_SECRET` | runtime | yes | signed `/preferences` links |
 | `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN` | **build** | no | client analytics |
 
-Not needed on the Worker (GitHub Actions / local scripts only): `VERCEL_DEPLOY_HOOK`, `SUBSTACK_PUBLICATION`, `SUBSTACK_AUTHOR_ID`, `SUBSTACK_PROXY_URL`, Firecrawl keys.
+Not needed on the Worker (GitHub Actions / local scripts only): `SUBSTACK_PUBLICATION`, `SUBSTACK_AUTHOR_ID`, `SUBSTACK_PROXY_URL`, Firecrawl keys. `VERCEL_DEPLOY_HOOK` is unused; delete that GitHub secret.
 
 ## Crons
 
-There is no `vercel.json` cron. These stay on GitHub Actions:
+These stay on GitHub Actions:
 
 - `ingest-jobs.yml` — daily 05:00 UTC
 - `scraper.yml` — daily 06:00 UTC
@@ -100,8 +100,8 @@ Do not map them to Worker Cron Triggers. They commit to git or run Python and ne
 
 `next.config.mjs` keeps `images.unoptimized: true`. Do not add a Wrangler `IMAGES` binding.
 
-## After DNS cutover (later, not now)
+## DNS
 
-1. Confirm `https://buildsaudi.<subdomain>.workers.dev` serves `/`, `/jobs`, and POST `/api/job-seeker` / `/api/suggest` / `/api/preferences` / `/api/substack`.
-2. GET `/api/egress-check` — if Substack returns 403, Worker egress is blocked (same class of issue as GitHub Actions).
-3. In the Worker, add custom domain `buildsaudi.co` **then** update DNS. Until then, leave Vercel as the origin.
+`buildsaudi.co` is served by the Worker. The deploy workflow proxies the apex and `www` records and adds the Worker routes. It does not change record targets.
+
+Disconnect the Vercel GitHub app (repo Settings → Integrations, or the Vercel project’s Git connection) so commits stop getting the “Account is blocked” status. Then delete the Vercel project.
