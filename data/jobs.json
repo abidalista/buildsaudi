@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-28T13:59:00.397Z",
+  "scraped_at": "2026-11-29T14:01:03.548Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -54,20 +54,6 @@
       "function": "sales",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/D84B028E41/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-85xca7",
-      "company_slug": "foodics",
-      "title": "Foodics Recruitment Open Day - Relationship Management Specialist | Al Madinah",
-      "company": "Foodics",
-      "location": "Madinah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/42737545C3/",
       "posted_date": "",
       "source": "workable"
     },
@@ -306,20 +292,6 @@
       "function": "other",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/gathern/j/10F3FA18A3/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "gathern-h9ecwt",
-      "company_slug": "gathern",
-      "title": "Guest Relations Associate (Fresh Graduates)",
-      "company": "Gathern",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "other",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/gathern/j/CF860B924F/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1262,34 +1234,6 @@
       "source": "workable"
     },
     {
-      "id": "syarah-9jv2jp",
-      "company_slug": "syarah",
-      "title": "Finance Trainee - Tamheer Program",
-      "company": "Syarah",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "intern",
-      "function": "finance",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/syarah/j/207901DF11/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "syarah-k0ajfo",
-      "company_slug": "syarah",
-      "title": "Human Resources Trainee - Tamheer Program",
-      "company": "Syarah",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "intern",
-      "function": "other",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/syarah/j/365470BF61/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "syarah-f17bdw",
       "company_slug": "syarah",
       "title": "IT Helpdesk Specialist",
@@ -1356,20 +1300,6 @@
       "function": "operations",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4726623101",
-      "posted_date": "2026-11-10",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-90ncl7",
-      "company_slug": "tamara",
-      "title": "Team Leader, Customer Care",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "operations",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5027129101",
       "posted_date": "2026-11-10",
       "source": "greenhouse"
     },
