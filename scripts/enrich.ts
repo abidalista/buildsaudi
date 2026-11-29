@@ -290,15 +290,6 @@ async function main() {
   console.log("=".repeat(50))
   console.log(`✅ Enriched ${enriched} companies`)
   console.log(`📊 Total companies: ${allRecords.length}`)
-
-  // Trigger Vercel redeploy if we enriched anything
-  if (enriched > 0 && process.env.VERCEL_DEPLOY_HOOK) {
-    console.log("\n🚀 Triggering Vercel redeploy...")
-    try {
-      await fetch(process.env.VERCEL_DEPLOY_HOOK, { method: "POST" })
-      console.log("   Deploy triggered!")
-    } catch {}
-  }
 }
 
 main().catch(console.error)

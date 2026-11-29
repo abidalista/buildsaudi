@@ -158,8 +158,7 @@ jobs:
             | tee /tmp/cf-dns.json | tee -a "$GITHUB_STEP_SUMMARY"
 
           # Orange-cloud apex/www so Worker routes can intercept. Leave record
-          # targets as-is (Vercel project stays). Custom Domains cannot overwrite
-          # those records.
+          # targets as-is. Custom Domains cannot overwrite those records.
           proxy_host() {
             local host="$1"
             echo "$DNS_LIST" | jq -c --arg h "$host" \

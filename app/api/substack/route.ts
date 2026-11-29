@@ -2,8 +2,7 @@
 //
 // Substack (Cloudflare) blocks GitHub Actions IP ranges with a 403, but accepts
 // requests from some app-host egress. So the digest runs on GitHub Actions and
-// sends only its Substack calls through here (Vercel today, Cloudflare Workers
-// after cutover).
+// sends only its Substack calls through here (Cloudflare Workers).
 //
 // The session cookie lives in host secrets (SUBSTACK_SID) and never leaves this function.
 //
@@ -18,6 +17,11 @@ const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
 
 const ALLOWED_HOSTS = new Set(["substack.com", "averageabidall.substack.com"]);
+
+// Not a page. GET would otherwise be 405 ("Blocked due to other 4xx" in Search Console).
+export function GET() {
+  return new Response(null, { status: 404 });
+}
 
 export async function POST(req: Request) {
   const secret = process.env.PROXY_SECRET;

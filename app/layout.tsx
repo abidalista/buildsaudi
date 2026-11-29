@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import { IBM_Plex_Sans_Arabic, Space_Grotesk, Space_Mono } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import { PostHogProvider } from './posthog-provider'
 import Script from 'next/script'
 import { MARKETING_COMPANY_COUNT_LABEL } from '@/lib/marketing'
@@ -83,7 +82,6 @@ export default function RootLayout({
         <PostHogProvider>
           {children}
         </PostHogProvider>
-        <Analytics />
       </body>
     </html>
   )

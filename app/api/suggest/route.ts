@@ -3,6 +3,11 @@ import { NextRequest, NextResponse } from "next/server"
 const AIRTABLE_API_KEY = process.env.AIRTABLE_API_KEY!
 const AIRTABLE_BASE_ID = process.env.AIRTABLE_BASE_ID!
 
+// Googlebot GETs this path from the client bundle. 405 is "Blocked due to other 4xx" in Search Console.
+export function GET() {
+  return new NextResponse(null, { status: 404 })
+}
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json()

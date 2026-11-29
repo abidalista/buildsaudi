@@ -66,9 +66,8 @@ export default function PrivacyPage() {
                 similar identifiers.
               </li>
               <li>
-                <strong className="font-medium text-[#111827]">Technical logs.</strong> Our hosting provider
-                (Vercel) and CDN (Cloudflare) may process IP addresses and request metadata to operate and
-                secure the site.
+                <strong className="font-medium text-[#111827]">Technical logs.</strong> Cloudflare, which
+                hosts the site, may process IP addresses and request metadata to operate and secure it.
               </li>
             </ul>
           </section>
@@ -88,7 +87,7 @@ export default function PrivacyPage() {
           <section className="space-y-3">
             <h2 className="text-base font-semibold text-[#111827] sm:text-lg">Third parties</h2>
             <p>
-              Depending on what you use on the site, data may be processed by providers such as Vercel,
+              Depending on what you use on the site, data may be processed by providers such as
               Cloudflare, Google Analytics, PostHog, Airtable, and Substack under their own privacy policies.
             </p>
           </section>

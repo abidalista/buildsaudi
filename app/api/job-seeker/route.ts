@@ -79,6 +79,11 @@ async function addToSubstack(email: string) {
   }
 }
 
+// Googlebot GETs this path from the client bundle. 405 is "Blocked due to other 4xx" in Search Console.
+export function GET() {
+  return new NextResponse(null, { status: 404 })
+}
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json()

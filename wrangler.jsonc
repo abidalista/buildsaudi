@@ -3,7 +3,7 @@
 // Images stay unoptimized (next.config images.unoptimized). Do not add an
 // IMAGES binding — Cloudflare Images is not free-tier and is not wanted.
 //
-// No Vercel cron (no vercel.json). Scheduled jobs stay on GitHub Actions:
+// Scheduled jobs stay on GitHub Actions, not Worker cron:
 // ingest-jobs.yml, scraper.yml, weekly-digest.yml. Those scripts write git
 // or run Python and cannot run as Worker Cron Triggers.
 //
