@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T04:43:55.062Z",
+  "scraped_at": "2026-12-04T05:48:31.016Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -338,34 +338,6 @@
       "source": "workable"
     },
     {
-      "id": "hala-bpg4xf",
-      "company_slug": "hala",
-      "title": "Credit Risk Analyst - Intern",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "intern",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5281677008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-ccwujs",
-      "company_slug": "hala",
-      "title": "Financial Audit & Assurance",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "finance",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5423054008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
       "id": "hala-8qd0x2",
       "company_slug": "hala",
       "title": "Manager, Governance & Operational Risk",
@@ -376,20 +348,6 @@
       "function": "other",
       "sector": "Fintech",
       "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5380451008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-nl8qs8",
-      "company_slug": "hala",
-      "title": "PMO - Project Manager",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "operations",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5285238008",
       "posted_date": "2026-12-01",
       "source": "greenhouse"
     },
@@ -432,20 +390,6 @@
       "function": "sales",
       "sector": "Fintech",
       "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5424279008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-u97ss7",
-      "company_slug": "hala",
-      "title": "Sanction Officer",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5399219008",
       "posted_date": "2026-12-01",
       "source": "greenhouse"
     },
@@ -1272,20 +1216,6 @@
       "function": "sales",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/syarah/j/6BB30EC062/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "syarah-tg9rkg",
-      "company_slug": "syarah",
-      "title": "Executive Assistant to the Chief Executive Officer",
-      "company": "Syarah",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/syarah/j/B725FF3C66/",
       "posted_date": "",
       "source": "workable"
     },
