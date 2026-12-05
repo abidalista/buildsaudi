@@ -15,7 +15,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "buildsaudi",
-  "main": ".open-next/worker.js",
+  "main": "cloudflare/worker.js",
   "compatibility_date": "2026-11-12",
   "compatibility_flags": [
     // Node.js APIs used by Next.js / OpenNext on Workers

@@ -13,6 +13,8 @@ import type { Metadata } from "next"
 
 const site = "https://buildsaudi.co"
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return stages.map((s) => ({ stage: s.slug }))
 }

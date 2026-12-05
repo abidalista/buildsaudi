@@ -35,7 +35,7 @@ Preconditions:
 ## Gotchas
 
 - The jobs search box has no `id`. Drive it by placeholder. After switching to English the name is `search jobs or companies...`.
-- Query string sync is async via `router.replace`. Wait for `q=` in the URL (or the filtered heading) rather than a fixed sleep.
+- Query string sync uses `history.replaceState` (not Next `router.replace`) so filtering does not re-run RSC. Wait for `q=` in the URL (or the filtered heading) rather than a fixed sleep.
 - Coverage copy and counts update with the catalog scrape. Assert names (`AI Engineer`, `Foodics`), not a hardcoded job total.
 - `Apply` and the AI-apply upsell are outbound. Proving them by navigating away is not a jobs-board proof. Check `href` only.
 - Homepage header `الوظائف` is a different string from the jobs-page title `الوظائف` in the tagline. After navigation, confirm the path `/jobs`.

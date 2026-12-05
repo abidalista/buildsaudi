@@ -18,22 +18,27 @@ function formulaEmail(email: string): string {
 
 async function findSeeker(email: string): Promise<{ id: string; fields: Record<string, unknown> } | null> {
   if (!AIRTABLE_API_KEY || !AIRTABLE_BASE_ID) return null
-  const params = new URLSearchParams({
-    filterByFormula: formulaEmail(email),
-    maxRecords: "1",
-  })
-  const res = await fetch(`${SEEKERS_URL}?${params}`, {
-    headers: { Authorization: `Bearer ${AIRTABLE_API_KEY}` },
-    cache: "no-store",
-  })
-  if (!res.ok) {
-    console.error("Airtable preferences lookup failed:", res.status, await res.text())
+  try {
+    const params = new URLSearchParams({
+      filterByFormula: formulaEmail(email),
+      maxRecords: "1",
+    })
+    const res = await fetch(`${SEEKERS_URL}?${params}`, {
+      headers: { Authorization: `Bearer ${AIRTABLE_API_KEY}` },
+      cache: "no-store",
+    })
+    if (!res.ok) {
+      console.error("Airtable preferences lookup failed:", res.status, await res.text())
+      return null
+    }
+    const data = await res.json()
+    const record = data.records?.[0]
+    if (!record?.id) return null
+    return { id: record.id, fields: record.fields || {} }
+  } catch (err) {
+    console.error("Airtable preferences lookup failed:", err)
     return null
   }
-  const data = await res.json()
-  const record = data.records?.[0]
-  if (!record?.id) return null
-  return { id: record.id, fields: record.fields || {} }
 }
 
 function parsePrefsBody(body: unknown): DigestPrefs {
@@ -66,7 +71,12 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json()
+    let body: { email?: unknown; prefs?: unknown }
+    try {
+      body = await req.json()
+    } catch {
+      return NextResponse.json({ error: "invalid json" }, { status: 400 })
+    }
     const email = typeof body.email === "string" ? body.email : ""
     if (!email.trim()) {
       return NextResponse.json({ error: "email required" }, { status: 400 })
