@@ -55,7 +55,6 @@ export const companies: Company[] = [
   { slug: "rewaa", name: "Rewaa", website: "https://rewaa.com", linkedin: "https://www.linkedin.com/company/rewaa", stage: "Series B", sector: ["E-commerce"], city: "Riyadh", description: "Inventory and POS for retailers.", careers_url: "https://rewaa.com/careers/", total_raised: "$45M", founded_year: 2018, last_round_date: "2025" , founders: "Mohammed Alqasir, Abdullah Aljadhai", team_size: "201-500"},
   { slug: "gathern", name: "Gathern", website: "https://gathern.co", linkedin: "https://www.linkedin.com/company/gathern", stage: "Series B", sector: ["E-commerce"], city: "Riyadh", description: "Vacation rental marketplace.", careers_url: "https://apply.workable.com/gathern", total_raised: "$72M", founded_year: 2019, last_round_date: "2024" , founders: "Latifah Altamimi, Eman Alsuwailem", team_size: "11-50"},
   { slug: "omniful", name: "Omniful", website: "https://omniful.com", linkedin: "https://www.linkedin.com/company/omniful", stage: "Seed", sector: ["E-commerce"], city: "Riyadh", description: "Cloud-native warehouse and fulfillment OS.", careers_url: "https://omniful.com/careers", founders: "Mostafa Abolnasr, Alankrit Nishad", total_raised: "$5.85M", team_size: "11-50", founded_year: 2021 },
-  { slug: "brkz", name: "BRKZ", website: "https://brkz.com", linkedin: "https://www.linkedin.com/company/brkz", stage: "Series A", sector: ["Construction"], city: "Riyadh", description: "Construction materials marketplace.", careers_url: "https://brkz.com", founders: "Ibrahim Manna", total_raised: "$22.5M", team_size: "51-200", founded_year: 2023, last_round_date: "Jan 2025" },
   { slug: "doos", name: "Doos", website: "https://doos.sa", linkedin: "https://www.linkedin.com/company/doosapp", stage: "Seed", sector: ["E-commerce"], city: "Riyadh", description: "Social commerce platform.", careers_url: "https://doos.sa"  },
 
   // ===== FOODTECH & DELIVERY =====
@@ -71,7 +70,6 @@ export const companies: Company[] = [
   // ===== EDTECH =====
   { slug: "classera", name: "Classera", website: "https://classera.com", linkedin: "https://www.linkedin.com/company/classera", stage: "Series A", sector: ["Edtech"], city: "Riyadh", description: "E-learning platform for schools.", careers_url: "https://classera.com", total_raised: "$40M", founded_year: 2012, last_round_date: "2023" , founders: "Mohammad Almadani, Mohammed Alashmawi", team_size: "201-500"},
   { slug: "algooru", name: "AlGooru", website: "https://algooru.com", linkedin: "https://www.linkedin.com/company/algooru", stage: "Series A", sector: ["Edtech"], city: "Riyadh", description: "Saudi's first licensed private tutoring platform.", careers_url: "https://algooru.com/careers", founders: "Khalid W. Abou Kassem, Omer Awad", total_raised: "$4M", team_size: "51-200" },
-  { slug: "arep", name: "AREP", website: "https://arep.sa", linkedin: "https://www.linkedin.com/company/arep-sa", stage: "Pre-Seed", sector: ["Edtech"], city: "Riyadh", description: "Lab training and a marketplace for scientific supplies.", careers_url: "https://arep.sa", founders: "Hussain Alhamami, Ibrahim Asiri, Rayan Ahmed, Alhanouf Alhmammi", total_raised: "Undisclosed", team_size: "1-10", founded_year: 2023, last_round_date: "Sep 2026" },
   { slug: "labayh", name: "Labayh", website: "https://labayh.net", linkedin: "https://www.linkedin.com/company/labayh", stage: "Series A", sector: ["Healthtech"], city: "Riyadh", description: "Mental health and wellness platform.", careers_url: "https://labayh.net", founders: "Basim Albeladi", founded_year: 2018, team_size: "51-200" , total_raised: "$5M+" },
 
   // ===== HEALTHTECH =====
@@ -139,7 +137,6 @@ export const companies: Company[] = [
   { slug: "halo-media", name: "Halo", website: "https://haloai.app", linkedin: "https://www.linkedin.com/company/halosa", stage: "Seed", sector: ["Media"], city: "Riyadh", description: "Digital advertising platform.", careers_url: "https://haloai.app" , total_raised: "$6M" },
 
   // ===== DEFENSE & AEROSPACE =====
-  { slug: "atam", name: "ATAM", website: "https://atam.careers", linkedin: "https://www.linkedin.com/company/atam", stage: "Seed", sector: ["Defense"], city: "Riyadh", description: "Builds autonomous defense systems.", careers_url: "https://atam.careers/jobs" , founders: "Faisal Al-khamissi, Muteb Alqani", team_size: "11-50", founded_year: 2026 },
   { slug: "neo-space", name: "Neo Space Group", website: "https://neospacegroup.com", linkedin: "https://www.linkedin.com/company/neospacegroup", stage: "Seed", sector: ["Defense"], city: "Riyadh", description: "Builds satellite and space technology.", careers_url: "https://neospacegroup.com" , team_size: "11-50", founded_year: 2024 },
 
   // ===== CYBERSECURITY =====
