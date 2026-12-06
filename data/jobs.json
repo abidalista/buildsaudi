@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T14:05:59.783Z",
+  "scraped_at": "2026-12-06T14:15:29.143Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -268,30 +268,16 @@
       "source": "workable"
     },
     {
-      "id": "gathern-nqw4k5",
+      "id": "gathern-qziff0",
       "company_slug": "gathern",
-      "title": "Director of Talent Acquisition",
+      "title": "ERP Functional Manager",
       "company": "Gathern",
       "location": "Riyadh, Saudi Arabia",
       "job_type": "Full-time",
       "experience_level": "senior",
-      "function": "people",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/gathern/j/AA37223F54/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "gathern-fq1cfb",
-      "company_slug": "gathern",
-      "title": "Executive Secretary",
-      "company": "Gathern",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
       "function": "other",
       "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/gathern/j/10F3FA18A3/",
+      "apply_url": "https://apply.workable.com/gathern/j/23842C33D6/",
       "posted_date": "",
       "source": "workable"
     },
@@ -336,62 +322,6 @@
       "apply_url": "https://apply.workable.com/gathern/j/C26ABD2A55/",
       "posted_date": "",
       "source": "workable"
-    },
-    {
-      "id": "hala-8qd0x2",
-      "company_slug": "hala",
-      "title": "Manager, Governance & Operational Risk",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5380451008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-nowcpc",
-      "company_slug": "hala",
-      "title": "Prospective Talent Pool - Ops, Sales, Marketing & Business",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "sales",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/4977385008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-cwuepl",
-      "company_slug": "hala",
-      "title": "Prospective Talent Pool - Technology & Product",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "people",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/4977378008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
-      "id": "hala-4p2b0d",
-      "company_slug": "hala",
-      "title": "Sales Program",
-      "company": "HALA",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "sales",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.greenhouse.io/hala/jobs/5424279008",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
     },
     {
       "id": "lean-technologies-bap5aw",
@@ -1216,6 +1146,20 @@
       "function": "sales",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/syarah/j/6BB30EC062/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "syarah-bh4w2r",
+      "company_slug": "syarah",
+      "title": "Human Resources Cooperative Training Intern (COOP)",
+      "company": "Syarah",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "intern",
+      "function": "other",
+      "sector": "E-commerce",
+      "apply_url": "https://apply.workable.com/syarah/j/F85D285030/",
       "posted_date": "",
       "source": "workable"
     },
