@@ -17,6 +17,7 @@ import {
 } from "@/components/ui/select"
 import { companies, getJobsByCompany, filterOptions } from "@/lib/data"
 import { withBuildSaudiUtm } from "@/lib/utm"
+import { formatPct, getSaudization } from "@/lib/saudization"
 import { aiApplyHref } from "@/lib/ai-apply"
 import { catalogCountLabel } from "@/lib/marketing"
 import { getCompanyDescription, descriptionsAr } from "@/lib/descriptions-ar"
@@ -718,6 +719,12 @@ export default function HomeClient() {
                             <div className="font-mono text-xs uppercase tracking-wider text-gray-600">Last Round</div>
                             <div className="text-xs sm:text-sm text-gray-900 font-medium">{company.last_round_date || "—"}</div>
                           </div>
+                          <div className="flex flex-col gap-0.5">
+                            <div className="font-mono text-xs uppercase tracking-wider text-gray-600">{t.saudization}</div>
+                            <div className="text-xs sm:text-sm text-gray-900 font-medium">
+                              <SaudizationValue slug={company.slug} lang={lang} />
+                            </div>
+                          </div>
                         </div>
                         <div className="mt-4 flex flex-col sm:flex-row gap-2">
                           <a
@@ -1057,6 +1064,23 @@ export default function HomeClient() {
 
 function NewTabHint({ lang }: { lang: Lang }) {
   return <span className="sr-only">{strings[lang].opensInNewTab}</span>
+}
+
+function SaudizationValue({ slug, lang }: { slug: string; lang: Lang }) {
+  const value = getSaudization(slug)
+  if (!value) return <>—</>
+  if (value.kind !== "figure") {
+    return <span className="text-gray-500">{strings[lang].notEnoughData}</span>
+  }
+  return (
+    <>
+      {formatPct(value.pct)}
+      <span className="text-gray-500">
+        {" "}
+        · n={value.n}
+      </span>
+    </>
+  )
 }
 
 function FilterSelect({

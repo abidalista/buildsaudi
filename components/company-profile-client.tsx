@@ -15,6 +15,7 @@ import { PageLangProvider, usePageLang } from "@/lib/use-page-lang"
 import { shouldInsertAiApplyPromo } from "@/lib/ai-apply"
 import { jobFreshnessStamp } from "@/lib/job-classify"
 import { withBuildSaudiUtm } from "@/lib/utm"
+import { formatPct, getSaudization } from "@/lib/saudization"
 import type { CompanyProfile } from "@/lib/company-profiles"
 import type { FaqItem } from "@/lib/aeo-content"
 import type { Company, Job } from "@/lib/types"
@@ -123,6 +124,7 @@ function CompanyProfileView({
                 <p className="mt-3 text-sm text-[#4b5563] leading-relaxed">
                   {profile?.summary || company.description}
                 </p>
+                <SaudizationLine slug={company.slug} />
                 {profile || (jobsSeen && jobs.length > 0) ? (
                   <p className="mt-3 text-xs font-mono text-[#06634D]">
                     {profile ? `Facts last checked ${profile.lastChecked}` : null}
@@ -326,6 +328,29 @@ function CompanyProfileView({
         <SiteFooter />
       </div>
     </AiApplyUpsellProvider>
+  )
+}
+
+function SaudizationLine({ slug }: { slug: string }) {
+  const { t } = usePageLang()
+  const value = getSaudization(slug)
+  if (!value) return null
+
+  return (
+    <div className="mt-3">
+      <div className="font-mono text-xs uppercase tracking-wider text-gray-600">{t.saudization}</div>
+      {value.kind === "figure" ? (
+        <p className="mt-0.5 text-sm text-[#4b5563]">
+          <span className="font-semibold text-[#111827]">{formatPct(value.pct)}</span>
+          <span className="text-[#6b7280]">
+            {" "}
+            · range {formatPct(value.low)}–{formatPct(value.high)} · n={value.n}
+          </span>
+        </p>
+      ) : (
+        <p className="mt-0.5 text-sm text-[#6b7280]">{t.notEnoughData}</p>
+      )}
+    </div>
   )
 }
 
