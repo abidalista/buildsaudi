@@ -381,9 +381,9 @@ function JobCard({ job, t, lang }: { job: Job; t: (typeof strings)[Lang]; lang: 
             companySlug={job.company_slug}
             jobTitle={job.title}
             placement="job_card"
-            className="px-3 py-2 bg-[#06634D] text-white text-xs sm:text-sm font-semibold rounded hover:bg-[#044D3B] transition-colors whitespace-nowrap"
+            className="px-3 py-2 border border-[#06634D] bg-white text-[#06634D] text-xs sm:text-sm font-semibold rounded hover:bg-[#06634D]/5 transition-colors whitespace-nowrap"
           >
-            {t.apply}
+            {t.applyManual}
           </TrackedApplyLink>
         </div>
       </div>

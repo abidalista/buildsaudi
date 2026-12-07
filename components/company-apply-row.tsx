@@ -46,9 +46,9 @@ export function CompanyApplyRow({
               companyName={company.name}
               companySlug={company.slug}
               placement={aiPlacement}
-              className="px-2 py-1 sm:px-2.5 sm:py-1.5 bg-[#06634D] text-white text-[10px] sm:text-xs font-semibold rounded hover:bg-[#06634D]/90 transition-colors whitespace-nowrap"
+              className="px-2 py-1 sm:px-2.5 sm:py-1.5 border border-[#06634D] bg-white text-[#06634D] text-[10px] sm:text-xs font-semibold rounded hover:bg-[#06634D]/5 transition-colors whitespace-nowrap"
             >
-              {t.apply}
+              {t.applyManual}
             </TrackedApplyLink>
           </div>
         </div>
