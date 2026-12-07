@@ -68,10 +68,10 @@ export function HubJobRow({
             companySlug={job.company_slug}
             jobTitle={job.title}
             placement={placement}
-            className="inline-flex shrink-0 items-center gap-1.5 rounded bg-[#06634D] px-3 py-2 text-xs font-semibold text-white hover:bg-[#044D3B] sm:text-sm"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[#06634D] bg-white px-3 py-2 text-xs font-semibold text-[#06634D] hover:bg-[#06634D]/5 sm:text-sm"
           >
             <ExternalLink className="size-3.5" />
-            {t.apply}
+            {t.applyManual}
           </TrackedApplyLink>
         </div>
       </div>
