@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T14:15:29.143Z",
+  "scraped_at": "2026-12-07T16:45:51.285Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -166,6 +166,20 @@
       "function": "other",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/46BBD74B98/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "foodics-1wpeci",
+      "company_slug": "foodics",
+      "title": "Sales Executive - Expansion Team",
+      "company": "Foodics",
+      "location": "Al Khobar, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "sales",
+      "sector": "Foodtech",
+      "apply_url": "https://apply.workable.com/foodics/j/38B5DFAE51/",
       "posted_date": "",
       "source": "workable"
     },
@@ -474,6 +488,20 @@
       "function": "other",
       "sector": "AI",
       "apply_url": "https://apply.workable.com/lucidya/j/0928C7A3A3/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "lucidya-ktus0v",
+      "company_slug": "lucidya",
+      "title": "Backend Software Engineer - Saudi National",
+      "company": "Lucidya",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "AI",
+      "apply_url": "https://apply.workable.com/lucidya/j/EBC77D72AE/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1178,6 +1206,20 @@
       "source": "workable"
     },
     {
+      "id": "tamara-37jczb",
+      "company_slug": "tamara",
+      "title": "Senior Product Manager - LMS",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "product",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4999809101",
+      "posted_date": "2026-12-07",
+      "source": "greenhouse"
+    },
+    {
       "id": "tamara-6hh2p2",
       "company_slug": "tamara",
       "title": "IT Manager",
@@ -1202,20 +1244,6 @@
       "function": "product",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4923367101",
-      "posted_date": "2026-11-30",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-37jczb",
-      "company_slug": "tamara",
-      "title": "Senior Product Manager - LMS",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "product",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4999809101",
       "posted_date": "2026-11-30",
       "source": "greenhouse"
     },
