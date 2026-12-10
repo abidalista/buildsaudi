@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T18:45:00.766Z",
+  "scraped_at": "2026-12-10T20:41:17.284Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -54,20 +54,6 @@
       "function": "sales",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/D84B028E41/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-g78hmf",
-      "company_slug": "foodics",
-      "title": "Foodics Recruitment Day - Field Sales Representative",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "sales",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/34613521FB/",
       "posted_date": "",
       "source": "workable"
     },
@@ -352,6 +338,20 @@
       "source": "ashby"
     },
     {
+      "id": "unifonic-iecyrk",
+      "company_slug": "unifonic",
+      "title": "Infrastructure Engineering Manager",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
+      "posted_date": "2026-10-29",
+      "source": "recruitee"
+    },
+    {
       "id": "lean-technologies-dy8y1a",
       "company_slug": "lean-technologies",
       "title": "Senior Compliance Manager",
@@ -392,6 +392,20 @@
       "apply_url": "https://jobs.smartrecruiters.com/Jisr/743999942459949",
       "posted_date": "2023-11-06",
       "source": "smartrecruiters"
+    },
+    {
+      "id": "lucidya-1khso",
+      "company_slug": "lucidya",
+      "title": "10x Backend Software Engineer - Saudi National",
+      "company": "Lucidya",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "AI",
+      "apply_url": "https://apply.workable.com/lucidya/j/EBC77D72AE/",
+      "posted_date": "",
+      "source": "workable"
     },
     {
       "id": "lucidya-qkyzik",
@@ -474,20 +488,6 @@
       "function": "other",
       "sector": "AI",
       "apply_url": "https://apply.workable.com/lucidya/j/0928C7A3A3/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "lucidya-ktus0v",
-      "company_slug": "lucidya",
-      "title": "Backend Software Engineer - Saudi National",
-      "company": "Lucidya",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "AI",
-      "apply_url": "https://apply.workable.com/lucidya/j/EBC77D72AE/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1358,20 +1358,6 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4805287101",
       "posted_date": "2026-11-02",
       "source": "greenhouse"
-    },
-    {
-      "id": "unifonic-iecyrk",
-      "company_slug": "unifonic",
-      "title": "Infrastructure Engineering Manager",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
-      "posted_date": "2026-10-29",
-      "source": "recruitee"
     },
     {
       "id": "tamara-1f5vg4",
