@@ -1,7 +1,7 @@
 "use client"
 
 import { useCallback, useEffect, useMemo, useState } from "react"
-import { usePathname, useRouter } from "next/navigation"
+import { usePathname } from "next/navigation"
 import posthog from "posthog-js"
 import Link from "next/link"
 import { Briefcase, MapPin, Search, X } from "lucide-react"
@@ -29,6 +29,12 @@ import { AiApplyBanner } from "@/components/ai-apply-banner"
 import { AiApplyBenefit } from "@/components/ai-apply-benefit"
 import { AiApplyPromoCard } from "@/components/ai-apply-promo-card"
 import { AiApplyUpsellProvider, TrackedApplyLink } from "@/components/ai-apply-upsell"
+import {
+  EMPTY_JOB_FILTERS,
+  jobFiltersFromSearch,
+  jobFiltersToSearch,
+  type JobBoardFilters,
+} from "@/lib/job-filters"
 
 function functionLabel(fn: JobFunction, t: (typeof strings)[Lang]): string {
   const map: Record<JobFunction, string> = {
@@ -55,20 +61,11 @@ function seniorityLabel(level: Seniority, t: (typeof strings)[Lang]): string {
   return map[level]
 }
 
-type JobBoardFilters = {
-  q: string
-  role: string
-  level: string
-  city: string
-  sector: string
-}
-
 export default function JobsBoard({
-  initialFilters = { q: "", role: "", level: "", city: "", sector: "" },
+  initialFilters = EMPTY_JOB_FILTERS,
 }: {
   initialFilters?: JobBoardFilters
 }) {
-  const router = useRouter()
   const pathname = usePathname()
   const [lang, setLang] = useState<Lang>(DEFAULT_LANG)
   const t = strings[lang]
@@ -79,9 +76,17 @@ export default function JobsBoard({
   const [seniority, setSeniority] = useState(initialFilters.level)
   const [city, setCity] = useState(initialFilters.city)
   const [showAlert, setShowAlert] = useState(false)
+  const [urlReady, setUrlReady] = useState(false)
 
   useEffect(() => {
     setLang(getStoredLang())
+    const fromUrl = jobFiltersFromSearch(window.location.search)
+    setSearch(fromUrl.q)
+    setSector(fromUrl.sector)
+    setFn(fromUrl.role)
+    setSeniority(fromUrl.level)
+    setCity(fromUrl.city)
+    setUrlReady(true)
   }, [])
 
   useEffect(() => {
@@ -94,17 +99,13 @@ export default function JobsBoard({
   }, [isRTL])
 
   useEffect(() => {
-    const params = new URLSearchParams()
-    if (search.trim()) params.set("q", search.trim())
-    if (fn) params.set("role", fn)
-    if (seniority) params.set("level", seniority)
-    if (city) params.set("city", city)
-    if (sector) params.set("sector", sector)
-    const next = params.toString()
-    const current = window.location.search.replace(/^\?/, "")
-    if (next === current) return
-    router.replace(next ? `${pathname}?${next}` : pathname, { scroll: false })
-  }, [search, fn, seniority, city, sector, pathname, router])
+    if (!urlReady) return
+    const next = jobFiltersToSearch({ q: search, role: fn, level: seniority, city, sector })
+    const dest = `${pathname}${next}`
+    const current = `${window.location.pathname}${window.location.search}`
+    if (dest === current) return
+    window.history.replaceState(null, "", dest)
+  }, [search, fn, seniority, city, sector, pathname, urlReady])
 
   const handleLangChange = useCallback(
     (next: Lang) => {

@@ -86,8 +86,15 @@ export function GET() {
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json()
-    const { name, title, email } = body
+    let body: { name?: unknown; title?: unknown; email?: unknown }
+    try {
+      body = await req.json()
+    } catch {
+      return NextResponse.json({ error: "invalid json" }, { status: 400 })
+    }
+    const name = typeof body.name === "string" ? body.name : ""
+    const title = typeof body.title === "string" ? body.title : ""
+    const email = typeof body.email === "string" ? body.email : ""
 
     if (!name?.trim() || !title?.trim() || !email?.trim()) {
       return NextResponse.json({ error: "All fields are required" }, { status: 400 })

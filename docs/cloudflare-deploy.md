@@ -2,6 +2,10 @@
 
 This repo builds and runs on Cloudflare Workers via `@opennextjs/cloudflare`. Production is the Worker, not Vercel. Custom domains `buildsaudi.co` and `www` are attached by the deploy workflow when the zone is on the same Cloudflare account (it already uses Cloudflare nameservers).
 
+`open-next.config.ts` uses the **read-only Static Assets incremental cache** plus **cache interception**, so prerendered pages (`/`, `/jobs`, `/company/*`, hubs) are served without booting the Next.js server. That is required to stay under the Workers Free 10ms CPU cap. Do not switch back to the default in-memory cache. Do not add R2 / KV / Durable Objects.
+
+`cloudflare/worker.js` is the Wrangler entry. It proxies `/ingest*` to PostHog with a raw `fetch` (no Next.js) and then hands everything else to the generated OpenNext worker.
+
 `@opennextjs/cloudflare` 1.20.16+ requires Next.js `>=16.4.5` (Nov 2026 security floor). This app is on Next `16.4.6`.
 
 ## GitHub Actions deploy
