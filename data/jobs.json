@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T20:31:13.534Z",
+  "scraped_at": "2026-12-13T19:47:11.566Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -1218,6 +1218,20 @@
       "apply_url": "https://apply.workable.com/syarah/j/BEF3074426/",
       "posted_date": "",
       "source": "workable"
+    },
+    {
+      "id": "tamara-nntax7",
+      "company_slug": "tamara",
+      "title": "Senior Credit Manager",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4888258101",
+      "posted_date": "2026-12-13",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-73vkw8",
