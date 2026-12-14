@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-13T19:47:11.566Z",
+  "scraped_at": "2026-12-14T22:08:46.446Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -338,17 +338,17 @@
       "source": "ashby"
     },
     {
-      "id": "unifonic-iecyrk",
+      "id": "unifonic-nudxcl",
       "company_slug": "unifonic",
-      "title": "Infrastructure Engineering Manager",
+      "title": "Senior Treasury Specialist",
       "company": "Unifonic",
       "location": "Riyadh, Saudi Arabia",
       "job_type": "Full-time",
       "experience_level": "senior",
-      "function": "other",
+      "function": "finance",
       "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
-      "posted_date": "2026-10-29",
+      "apply_url": "https://jobs.unifonic.com/o/senior-treasury-specialist",
+      "posted_date": "2026-11-10",
       "source": "recruitee"
     },
     {
@@ -1332,20 +1332,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "unifonic-nudxcl",
-      "company_slug": "unifonic",
-      "title": "Senior Treasury Specialist",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "finance",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/senior-treasury-specialist",
-      "posted_date": "2026-11-10",
-      "source": "recruitee"
-    },
-    {
       "id": "tamara-x73ega",
       "company_slug": "tamara",
       "title": "Tamara Builders Program - Data",
@@ -1372,6 +1358,20 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4805287101",
       "posted_date": "2026-11-02",
       "source": "greenhouse"
+    },
+    {
+      "id": "unifonic-iecyrk",
+      "company_slug": "unifonic",
+      "title": "Infrastructure Engineering Manager",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
+      "posted_date": "2026-10-29",
+      "source": "recruitee"
     },
     {
       "id": "tamara-1f5vg4",
@@ -1483,20 +1483,6 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
       "posted_date": "2026-08-24",
-      "source": "recruitee"
-    },
-    {
-      "id": "unifonic-5zrmfk",
-      "company_slug": "unifonic",
-      "title": "Key Account Manager",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "sales",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/key-account-manager-2",
-      "posted_date": "2026-08-04",
       "source": "recruitee"
     }
   ]
