@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T22:08:46.446Z",
+  "scraped_at": "2026-12-16T00:58:05.514Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -1220,6 +1220,34 @@
       "source": "workable"
     },
     {
+      "id": "tamara-9h36kn",
+      "company_slug": "tamara",
+      "title": "Associate Trust & Safety Investigator",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "entry",
+      "function": "other",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060265101",
+      "posted_date": "2026-12-15",
+      "source": "greenhouse"
+    },
+    {
+      "id": "tamara-q3s133",
+      "company_slug": "tamara",
+      "title": "Credit Operations Associate",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "entry",
+      "function": "operations",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060315101",
+      "posted_date": "2026-12-15",
+      "source": "greenhouse"
+    },
+    {
       "id": "tamara-nntax7",
       "company_slug": "tamara",
       "title": "Senior Credit Manager",
@@ -1329,20 +1357,6 @@
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4726623101",
       "posted_date": "2026-11-10",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-x73ega",
-      "company_slug": "tamara",
-      "title": "Tamara Builders Program - Data",
-      "company": "Tamara",
-      "location": "Riyadh Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5028314101",
-      "posted_date": "2026-11-05",
       "source": "greenhouse"
     },
     {
