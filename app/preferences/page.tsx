@@ -15,13 +15,10 @@ export const metadata: Metadata = {
   },
 }
 
-export default async function PreferencesPage({
-  searchParams,
-}: {
-  searchParams: Promise<Record<string, string | string[] | undefined>>
-}) {
-  const params = await searchParams
-  const email = typeof params.email === "string" ? params.email : ""
+// Email/token stay on the query string and are read client-side so this page
+// can be prerendered. Awaiting searchParams would make it dynamic SSR.
+export const dynamic = "force-static"
 
-  return <PreferencesForm initialEmail={email} />
+export default function PreferencesPage() {
+  return <PreferencesForm initialEmail="" />
 }

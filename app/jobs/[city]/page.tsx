@@ -16,6 +16,8 @@ import type { Metadata } from "next"
 
 const site = "https://buildsaudi.co"
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return cities.map((c) => ({ city: c.slug }))
 }
