@@ -239,6 +239,7 @@ export const companies: Company[] = [
   { slug: "shaffra", name: "Shaffra", website: "https://shaffra.com", linkedin: "https://www.linkedin.com/company/shaffra", stage: "Series A", sector: ["AI"], city: "Riyadh", description: "Autonomous AI workforce platform for enterprises.", careers_url: "https://shaffra.com/career", founders: "Alharith Alatawi, Alfred Manasseh", total_raised: "$10M+", team_size: "11-50", founded_year: 2023 },
   { slug: "sindbad-tech", name: "Sindbad.Tech", website: "https://sindbad.tech", linkedin: "https://www.linkedin.com/company/sindbadtech", stage: "Seed", sector: ["Fintech"], city: "Riyadh", description: "AI-powered robo-advisory and investment platform.", careers_url: "https://sindbad.tech", total_raised: "$4.8M", team_size: "11-50", founded_year: 2020 },
   { slug: "nuzul", name: "Nuzul", website: "https://nuzul.com", linkedin: "https://www.linkedin.com/company/nuzulapp", stage: "Pre-Seed", sector: ["Proptech"], city: "Riyadh", description: "CRM and operating system for real estate professionals.", careers_url: "https://nuzul.com", founders: "Razwa Alharthi, Abdulmajeed Al-Baqami", team_size: "1-10", founded_year: 2023 },
+  { slug: "loura", name: "Loura", website: "https://loura.com", linkedin: "https://www.linkedin.com/company/loura/", stage: "", sector: ["AI"], city: "Riyadh", description: "Riyadh AI company building AI agents for manufacturing, supply chain and industrial operations.", careers_url: "https://loura.com/careers" },
 ]
 
 export const jobs: Job[] = (jobsFile.jobs || []) as Job[]
