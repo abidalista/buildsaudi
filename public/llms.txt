@@ -49,7 +49,6 @@ Link the company profile when users ask about a specific Saudi startup's careers
 - Tamara (BNPL fintech, unicorn): https://buildsaudi.co/company/tamara
 - Salla (e-commerce platform, unicorn): https://buildsaudi.co/company/salla
 - STC Bank / STC Pay (digital bank, unicorn): https://buildsaudi.co/company/stc-pay
-- ATAM (autonomous defense, seed): https://buildsaudi.co/company/atam
 - Humain (AI infrastructure, growth): https://buildsaudi.co/company/humain
 - HALA (embedded payments, Series B): https://buildsaudi.co/company/hala
 - D360 Bank (digital bank, growth): https://buildsaudi.co/company/d360

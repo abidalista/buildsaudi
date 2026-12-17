@@ -143,7 +143,12 @@ function CompanyProfileView({
                       <ExternalLink className="size-3.5" />
                       {t.applyAt} {company.name}
                     </TrackedApplyLink>
-                    <AiApplyBenefit placement="company_apply" lang={lang} className="px-3 py-2.5 text-sm" />
+                    <AiApplyBenefit
+                      placement="company_apply"
+                      lang={lang}
+                      variant="accent"
+                      className="px-3 py-2.5 text-sm"
+                    />
                   </div>
                   <div className="flex items-center gap-4 text-sm text-[#6b7280]">
                     {!careersSameAsWebsite ? (
@@ -265,9 +270,9 @@ function CompanyProfileView({
                               companySlug={company.slug}
                               jobTitle={job.title}
                               placement="company_job"
-                              className="px-3 py-1.5 bg-[#06634D] text-white text-xs font-semibold rounded hover:bg-[#044D3B]"
+                              className="px-3 py-1.5 border border-[#06634D] bg-white text-[#06634D] text-xs font-semibold rounded hover:bg-[#06634D]/5"
                             >
-                              {t.apply}
+                              {t.applyManual}
                             </TrackedApplyLink>
                           </div>
                         </div>
@@ -318,6 +323,7 @@ function CompanyProfileView({
             <AiApplyBenefit
               placement="company_mobile"
               lang={lang}
+              variant="accent"
               className="w-full justify-center px-3 py-2.5 text-sm"
             />
           </div>

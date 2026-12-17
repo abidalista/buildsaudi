@@ -16,6 +16,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { companies, getJobsByCompany, filterOptions } from "@/lib/data"
+import { isRecentlyFunded } from "@/lib/recently-funded"
 import { withBuildSaudiUtm } from "@/lib/utm"
 import { aiApplyHref } from "@/lib/ai-apply"
 import { catalogCountLabel } from "@/lib/marketing"
@@ -65,6 +66,7 @@ export default function HomeClient() {
     city: "",
     companyStage: "",
   })
+  const [recentlyFunded, setRecentlyFunded] = useState(false)
   const [expandedCards, setExpandedCards] = useState<Set<string>>(new Set())
   const [showSuggest, setShowSuggest] = useState(false)
   const [showJobSeeker, setShowJobSeeker] = useState(false)
@@ -118,8 +120,10 @@ export default function HomeClient() {
   }, [])
 
   // Deep link from company pages: /?open_alerts=1
+  // Recently funded toggle: /?funded=1
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
+    if (params.get("funded") === "1") setRecentlyFunded(true)
     if (params.get("open_alerts") !== "1") return
     openJobSeeker("deep_link")
     params.delete("open_alerts")
@@ -225,7 +229,7 @@ export default function HomeClient() {
     })
   }
 
-  const filteredCompanies = useMemo(() => {
+  const baseFilteredCompanies = useMemo(() => {
     return companies.filter((company) => {
       const q = search.toLowerCase()
       const companyJobs = getJobsByCompany(company.slug)
@@ -245,8 +249,20 @@ export default function HomeClient() {
         !filters.companyStage || company.stage === filters.companyStage
 
       return matchesSearch && matchesSector && matchesCity && matchesStage
-    }).sort((a, b) => (b.founded_year || 0) - (a.founded_year || 0))
+    })
   }, [search, filters])
+
+  const recentlyFundedCount = useMemo(
+    () => baseFilteredCompanies.filter((c) => isRecentlyFunded(c.last_round_date)).length,
+    [baseFilteredCompanies],
+  )
+
+  const filteredCompanies = useMemo(() => {
+    const list = recentlyFunded
+      ? baseFilteredCompanies.filter((c) => isRecentlyFunded(c.last_round_date))
+      : baseFilteredCompanies
+    return [...list].sort((a, b) => (b.founded_year || 0) - (a.founded_year || 0))
+  }, [baseFilteredCompanies, recentlyFunded])
 
   // track search with debounce
   useEffect(() => {
@@ -267,8 +283,25 @@ export default function HomeClient() {
     })
   }, [])
 
+  const syncFundedParam = (on: boolean) => {
+    const params = new URLSearchParams(window.location.search)
+    if (on) params.set("funded", "1")
+    else params.delete("funded")
+    const qs = params.toString()
+    window.history.replaceState({}, "", qs ? `/?${qs}` : "/")
+  }
+
+  const toggleRecentlyFunded = () => {
+    const next = !recentlyFunded
+    setRecentlyFunded(next)
+    syncFundedParam(next)
+    if (next) posthog.capture("filter_applied", { filter_type: "recentlyFunded", filter_value: "true" })
+  }
+
   const clearFilters = () => {
     setSearch("")
+    setRecentlyFunded(false)
+    syncFundedParam(false)
     setFilters({
       jobType: "",
       experienceLevel: "",
@@ -490,6 +523,14 @@ export default function HomeClient() {
                 placeholder={t.allStages}
               />
             </div>
+            <div className="w-full">
+              <RecentlyFundedToggle
+                pressed={recentlyFunded}
+                onToggle={toggleRecentlyFunded}
+                label={`${t.recentlyFunded} (${recentlyFundedCount})`}
+                className="flex w-full justify-center px-2 py-1.5"
+              />
+            </div>
 
             {/* Suggest Company button */}
             <button
@@ -543,6 +584,12 @@ export default function HomeClient() {
                 options={filterOptions.companyStage}
                 placeholder={t.stage}
               />
+              <RecentlyFundedToggle
+                pressed={recentlyFunded}
+                onToggle={toggleRecentlyFunded}
+                label={`${t.recentlyFunded} (${recentlyFundedCount})`}
+                className="inline-flex px-2 py-1.5 whitespace-nowrap"
+              />
               <button
                 onClick={() => {
                   posthog.capture("suggest_company_opened", { placement: "mobile_filters" })
@@ -590,27 +637,12 @@ export default function HomeClient() {
                             {/* Badges - desktop only inline */}
                             <div className="hidden sm:flex flex-shrink-0 flex-col items-end gap-2">
                               <div className="flex items-center gap-2">
-                                {company.last_round_date && (() => {
-                                  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
-                                  const parts = company.last_round_date.split(" ")
-                                  if (parts.length === 2) {
-                                    const m = months.indexOf(parts[0])
-                                    const y = parseInt(parts[1])
-                                    if (m !== -1 && !isNaN(y)) {
-                                      // UTC so server/client agree (avoids React #418 hydration mismatch)
-                                      const now = new Date()
-                                      const monthsAgo =
-                                        (now.getUTCFullYear() * 12 + now.getUTCMonth()) - (y * 12 + m)
-                                      if (monthsAgo <= 12) return (
-                                        <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-emerald-50 border border-emerald-300 text-emerald-700 text-xs font-semibold rounded-full whitespace-nowrap">
-                                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse inline-block" />
-                                          Recently Funded
-                                        </span>
-                                      )
-                                    }
-                                  }
-                                  return null
-                                })()}
+                                {isRecentlyFunded(company.last_round_date) && (
+                                  <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-emerald-50 border border-emerald-300 text-emerald-700 text-xs font-semibold rounded-full whitespace-nowrap">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse inline-block" />
+                                    Recently Funded
+                                  </span>
+                                )}
                                 <span className="px-2.5 py-1 bg-gray-100 border border-gray-200 text-gray-700 text-xs uppercase tracking-wider rounded whitespace-nowrap">
                                   {company.sector[0]}
                                 </span>
@@ -1057,6 +1089,34 @@ export default function HomeClient() {
 
 function NewTabHint({ lang }: { lang: Lang }) {
   return <span className="sr-only">{strings[lang].opensInNewTab}</span>
+}
+
+function RecentlyFundedToggle({
+  pressed,
+  onToggle,
+  label,
+  className,
+}: {
+  pressed: boolean
+  onToggle: () => void
+  label: string
+  className: string
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      onClick={onToggle}
+      className={`${className} items-center gap-1.5 text-xs rounded cursor-pointer transition-all focus:outline-none focus:ring-2 focus:ring-[#06634D] ${
+        pressed
+          ? "bg-emerald-50 border border-emerald-300 text-emerald-700 font-semibold"
+          : "bg-white border border-gray-300 text-gray-900 hover:border-emerald-300 hover:text-emerald-700"
+      }`}
+    >
+      {pressed && <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse inline-block" />}
+      {label}
+    </button>
+  )
 }
 
 function FilterSelect({

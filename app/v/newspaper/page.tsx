@@ -40,7 +40,7 @@ export default function NewspaperPage() {
     setSearch("")
   }
 
-  const hotCompanies = companies.filter((c) => ["humain", "atam", "lucidya"].includes(c.slug))
+  const hotCompanies = companies.filter((c) => ["humain", "lucidya"].includes(c.slug))
   const todayStr = new Date().toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" })
 
   return (
