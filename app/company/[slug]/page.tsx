@@ -9,6 +9,8 @@ import type { Metadata } from "next"
 
 const site = "https://buildsaudi.co"
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return companies.map((company) => ({ slug: company.slug }))
 }

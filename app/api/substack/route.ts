@@ -24,35 +24,46 @@ export function GET() {
 }
 
 export async function POST(req: Request) {
-  const secret = process.env.PROXY_SECRET;
-  if (!secret || req.headers.get("x-proxy-secret") !== secret) {
-    return Response.json({ error: "unauthorized" }, { status: 401 });
+  try {
+    const secret = process.env.PROXY_SECRET;
+    if (!secret || req.headers.get("x-proxy-secret") !== secret) {
+      return Response.json({ error: "unauthorized" }, { status: 401 });
+    }
+
+    const sid = process.env.SUBSTACK_SID;
+    if (!sid) {
+      return Response.json({ error: "SUBSTACK_SID not configured" }, { status: 500 });
+    }
+
+    let payload: { host?: unknown; path?: unknown; method?: unknown; body?: unknown };
+    try {
+      payload = await req.json();
+    } catch {
+      return Response.json({ error: "invalid json" }, { status: 400 });
+    }
+
+    const { host, path, method = "GET", body } = payload;
+
+    if (typeof host !== "string" || !ALLOWED_HOSTS.has(host)) {
+      return Response.json({ error: `host not allowed: ${host}` }, { status: 400 });
+    }
+    if (typeof path !== "string" || !path.startsWith("/api/")) {
+      return Response.json({ error: `path not allowed: ${path}` }, { status: 400 });
+    }
+
+    const res = await fetch(`https://${host}${path}`, {
+      method: typeof method === "string" ? method : "GET",
+      headers: {
+        Cookie: `substack.sid=${sid}`,
+        "Content-Type": "application/json",
+        "User-Agent": BROWSER_UA,
+      },
+      body: body === undefined ? undefined : JSON.stringify(body),
+      cache: "no-store",
+    });
+
+    return Response.json({ status: res.status, body: await res.text() });
+  } catch {
+    return Response.json({ error: "Server error" }, { status: 502 });
   }
-
-  const sid = process.env.SUBSTACK_SID;
-  if (!sid) {
-    return Response.json({ error: "SUBSTACK_SID not configured" }, { status: 500 });
-  }
-
-  const { host, path, method = "GET", body } = await req.json();
-
-  if (!ALLOWED_HOSTS.has(host)) {
-    return Response.json({ error: `host not allowed: ${host}` }, { status: 400 });
-  }
-  if (typeof path !== "string" || !path.startsWith("/api/")) {
-    return Response.json({ error: `path not allowed: ${path}` }, { status: 400 });
-  }
-
-  const res = await fetch(`https://${host}${path}`, {
-    method,
-    headers: {
-      Cookie: `substack.sid=${sid}`,
-      "Content-Type": "application/json",
-      "User-Agent": BROWSER_UA,
-    },
-    body: body === undefined ? undefined : JSON.stringify(body),
-    cache: "no-store",
-  });
-
-  return Response.json({ status: res.status, body: await res.text() });
 }

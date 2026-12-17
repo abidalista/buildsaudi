@@ -88,8 +88,11 @@ export function PreferencesForm({ initialEmail }: { initialEmail: string }) {
   }, [])
 
   useEffect(() => {
-    if (!initialEmail.trim()) return
-    void loadPrefs(initialEmail)
+    const fromUrl =
+      initialEmail.trim() || new URLSearchParams(window.location.search).get("email") || ""
+    if (!fromUrl.trim()) return
+    setEmail(fromUrl)
+    void loadPrefs(fromUrl)
   }, [initialEmail, loadPrefs])
 
   const savePrefs = async (e: React.FormEvent) => {

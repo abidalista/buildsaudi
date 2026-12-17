@@ -17,24 +17,11 @@ export const metadata: Metadata = {
   },
 }
 
-function firstParam(value: string | string[] | undefined): string {
-  return typeof value === "string" ? value : ""
-}
+// Query-string filters live on the client. Reading searchParams here would
+// force dynamic SSR on every /jobs hit and blow the Workers Free 10ms CPU cap.
+export const dynamic = "force-static"
 
-export default async function JobsPage({
-  searchParams,
-}: {
-  searchParams: Promise<Record<string, string | string[] | undefined>>
-}) {
-  const params = await searchParams
-  const initialFilters = {
-    q: firstParam(params.q),
-    role: firstParam(params.role),
-    level: firstParam(params.level),
-    city: firstParam(params.city),
-    sector: firstParam(params.sector),
-  }
-
+export default function JobsPage() {
   const breadcrumbLd = buildBreadcrumbJsonLd([
     { name: "BuildSaudi", url: site },
     { name: "Jobs", url: `${site}/jobs` },
@@ -57,7 +44,7 @@ export default async function JobsPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
-      <JobsBoard initialFilters={initialFilters} />
+      <JobsBoard />
     </>
   )
 }

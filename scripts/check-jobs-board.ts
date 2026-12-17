@@ -2,6 +2,7 @@ import assert from "node:assert/strict"
 import { extractJobCity, jobFreshnessStamp } from "../lib/job-classify"
 import { withBuildSaudiUtm } from "../lib/utm"
 import { jobFilterOptions, jobs, jobsScrapedAt } from "../lib/data"
+import { EMPTY_JOB_FILTERS, jobFiltersFromSearch, jobFiltersToSearch } from "../lib/job-filters"
 
 assert.equal(extractJobCity("Riyadh, Saudi Arabia"), "Riyadh")
 assert.equal(extractJobCity("Riyadh, Riyadh Province, Saudi Arabia"), "Riyadh")
@@ -33,6 +34,19 @@ assert.ok(jobFilterOptions.city.includes("Jeddah"))
 assert.ok(!jobFilterOptions.city.includes("Saudi Arabia"))
 assert.ok(jobs.every((job) => job.function && job.experience_level))
 assert.ok(jobsScrapedAt)
+
+assert.deepEqual(jobFiltersFromSearch("?q=engineer&city=Riyadh"), {
+  q: "engineer",
+  role: "",
+  level: "",
+  city: "Riyadh",
+  sector: "",
+})
+assert.equal(
+  jobFiltersToSearch({ ...EMPTY_JOB_FILTERS, q: "engineer", city: "Riyadh" }),
+  "?q=engineer&city=Riyadh",
+)
+assert.equal(jobFiltersToSearch(EMPTY_JOB_FILTERS), "")
 
 console.log("jobs-board checks passed")
 console.log(`cities: ${jobFilterOptions.city.join(", ")}`)

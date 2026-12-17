@@ -10,8 +10,15 @@ export function GET() {
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json()
-    const { companyName, website, details } = body
+    let body: { companyName?: unknown; website?: unknown; details?: unknown }
+    try {
+      body = await req.json()
+    } catch {
+      return NextResponse.json({ error: "invalid json" }, { status: 400 })
+    }
+    const companyName = typeof body.companyName === "string" ? body.companyName : ""
+    const website = typeof body.website === "string" ? body.website : ""
+    const details = typeof body.details === "string" ? body.details : ""
 
     if (!companyName || typeof companyName !== "string" || companyName.trim().length === 0) {
       return NextResponse.json({ error: "Company name is required" }, { status: 400 })
