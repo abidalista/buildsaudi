@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T11:30:39.383Z",
+  "scraped_at": "2026-12-18T11:01:00.823Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -26,20 +26,6 @@
       "function": "sales",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/3500AF9A8B/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-wk8rxz",
-      "company_slug": "foodics",
-      "title": "Field Sales Representative",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "sales",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/34613521FB/",
       "posted_date": "",
       "source": "workable"
     },
@@ -324,6 +310,20 @@
       "source": "ashby"
     },
     {
+      "id": "mrsool-6qmhcy",
+      "company_slug": "mrsool",
+      "title": "Senior Accountant",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "finance",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "unifonic-nudxcl",
       "company_slug": "unifonic",
       "title": "Senior Treasury Specialist",
@@ -377,6 +377,20 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
       "posted_date": "2026-09-10",
+      "source": "recruitee"
+    },
+    {
+      "id": "unifonic-6m1y3i",
+      "company_slug": "unifonic",
+      "title": "Part-Time Arabic Linguist – AI & TTS",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
+      "posted_date": "2026-08-24",
       "source": "recruitee"
     },
     {
@@ -884,20 +898,6 @@
       "source": "workable"
     },
     {
-      "id": "mrsool-6qmhcy",
-      "company_slug": "mrsool",
-      "title": "Senior Accountant",
-      "company": "Mrsool",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "finance",
-      "sector": "Logistics",
-      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "salla-2b76g",
       "company_slug": "salla",
       "title": "Accountant (Shipping or Logistic)",
@@ -1206,6 +1206,20 @@
       "source": "workable"
     },
     {
+      "id": "syarah-mgyjxb",
+      "company_slug": "syarah",
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "company": "Syarah",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "E-commerce",
+      "apply_url": "https://apply.workable.com/syarah/j/692199D845/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "syarah-bh4w2r",
       "company_slug": "syarah",
       "title": "Human Resources Cooperative Training Intern (COOP)",
@@ -1232,6 +1246,20 @@
       "apply_url": "https://apply.workable.com/syarah/j/BEF3074426/",
       "posted_date": "",
       "source": "workable"
+    },
+    {
+      "id": "tamara-5xkzhk",
+      "company_slug": "tamara",
+      "title": "Collections Operation Associate",
+      "company": "Tamara",
+      "location": "Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "entry",
+      "function": "other",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5074093101",
+      "posted_date": "2026-12-17",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-481sx9",
@@ -1388,20 +1416,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-6hh2p2",
-      "company_slug": "tamara",
-      "title": "IT Manager",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5036660101",
-      "posted_date": "2026-12-01",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-o1fjhe",
       "company_slug": "tamara",
       "title": "Senior Product Manager - Card Issuance",
@@ -1486,34 +1500,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-metbvw",
-      "company_slug": "tamara",
-      "title": "Compliance Senior Associate",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4969694101",
-      "posted_date": "2026-10-22",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-bdhlg1",
-      "company_slug": "tamara",
-      "title": "Collections Advisor",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5005774101",
-      "posted_date": "2026-10-19",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-v06fgz",
       "company_slug": "tamara",
       "title": "Tamara Builders Program",
@@ -1540,20 +1526,6 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101",
       "posted_date": "2026-10-12",
       "source": "greenhouse"
-    },
-    {
-      "id": "unifonic-6m1y3i",
-      "company_slug": "unifonic",
-      "title": "Part-Time Arabic Linguist – AI & TTS",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
-      "posted_date": "2026-08-24",
-      "source": "recruitee"
     }
   ]
 }
