@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T10:31:57.019Z",
+  "scraped_at": "2026-12-20T10:39:45.887Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -310,20 +310,6 @@
       "source": "ashby"
     },
     {
-      "id": "mrsool-6qmhcy",
-      "company_slug": "mrsool",
-      "title": "Senior Accountant",
-      "company": "Mrsool",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "finance",
-      "sector": "Logistics",
-      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "unifonic-nudxcl",
       "company_slug": "unifonic",
       "title": "Senior Treasury Specialist",
@@ -377,20 +363,6 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
       "posted_date": "2026-09-10",
-      "source": "recruitee"
-    },
-    {
-      "id": "unifonic-6m1y3i",
-      "company_slug": "unifonic",
-      "title": "Part-Time Arabic Linguist – AI & TTS",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
-      "posted_date": "2026-08-24",
       "source": "recruitee"
     },
     {
@@ -898,6 +870,20 @@
       "source": "workable"
     },
     {
+      "id": "mrsool-6qmhcy",
+      "company_slug": "mrsool",
+      "title": "Senior Accountant",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "finance",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "salla-2b76g",
       "company_slug": "salla",
       "title": "Accountant (Shipping or Logistic)",
@@ -1006,20 +992,6 @@
       "function": "engineering",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/salla/j/2B4600D833/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "salla-nps9oz",
-      "company_slug": "salla",
-      "title": "Marketing Communications Manager",
-      "company": "Salla",
-      "location": "Jeddah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "marketing",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/salla/j/3EE94DA795/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1164,20 +1136,6 @@
       "source": "workable"
     },
     {
-      "id": "salla-4qes2k",
-      "company_slug": "salla",
-      "title": "SEO Manager",
-      "company": "Salla",
-      "location": "Jeddah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "marketing",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/salla/j/028A1DF2A6/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "salla-snkes3",
       "company_slug": "salla",
       "title": "Staff Product Manager - Enterprise",
@@ -1246,6 +1204,20 @@
       "apply_url": "https://apply.workable.com/syarah/j/BEF3074426/",
       "posted_date": "",
       "source": "workable"
+    },
+    {
+      "id": "tamara-dvzhtz",
+      "company_slug": "tamara",
+      "title": "Customer Care Advisor (Tamheer)",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "intern",
+      "function": "operations",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4939592101",
+      "posted_date": "2026-12-20",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-5xkzhk",
@@ -1360,20 +1332,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-8xj03",
-      "company_slug": "tamara",
-      "title": "Workforce Analyst",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060273101",
-      "posted_date": "2026-12-16",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-nntax7",
       "company_slug": "tamara",
       "title": "Senior Credit Manager",
@@ -1458,20 +1416,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-f41x0y",
-      "company_slug": "tamara",
-      "title": "Customer Care Advisor (Voice)",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "operations",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4726623101",
-      "posted_date": "2026-11-10",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-acjbpd",
       "company_slug": "tamara",
       "title": "People Business Partner",
@@ -1526,6 +1470,20 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101",
       "posted_date": "2026-10-12",
       "source": "greenhouse"
+    },
+    {
+      "id": "unifonic-6m1y3i",
+      "company_slug": "unifonic",
+      "title": "Part-Time Arabic Linguist – AI & TTS",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
+      "posted_date": "2026-08-24",
+      "source": "recruitee"
     }
   ]
 }
