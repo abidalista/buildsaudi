@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T10:39:45.887Z",
+  "scraped_at": "2026-12-21T12:46:32.913Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -12,6 +12,20 @@
       "function": "finance",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/FB74E1BE9C/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "foodics-c9wzz2",
+      "company_slug": "foodics",
+      "title": "Cyber Security Specialist",
+      "company": "Foodics",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "Foodtech",
+      "apply_url": "https://apply.workable.com/foodics/j/C86A6B4A8D/",
       "posted_date": "",
       "source": "workable"
     },
@@ -282,20 +296,6 @@
       "source": "workable"
     },
     {
-      "id": "lean-technologies-bap5aw",
-      "company_slug": "lean-technologies",
-      "title": "IT Support Engineer - Saudi National",
-      "company": "Lean Technologies",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "Fintech",
-      "apply_url": "https://jobs.ashbyhq.com/LeanTech/8fbff99b-86d0-4067-b42b-855ad48a8286",
-      "posted_date": "2026-11-23",
-      "source": "ashby"
-    },
-    {
       "id": "lean-technologies-pjfgiz",
       "company_slug": "lean-technologies",
       "title": "Senior Data Scientist",
@@ -308,6 +308,20 @@
       "apply_url": "https://jobs.ashbyhq.com/LeanTech/c91018c7-8c82-4c05-83e3-821ae9ade49c",
       "posted_date": "2026-11-19",
       "source": "ashby"
+    },
+    {
+      "id": "mrsool-6qmhcy",
+      "company_slug": "mrsool",
+      "title": "Senior Accountant",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "finance",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
+      "posted_date": "",
+      "source": "workable"
     },
     {
       "id": "unifonic-nudxcl",
@@ -352,17 +366,17 @@
       "source": "ashby"
     },
     {
-      "id": "unifonic-ltdoib",
+      "id": "unifonic-6m1y3i",
       "company_slug": "unifonic",
-      "title": "Strategic Account Manager",
+      "title": "Part-Time Arabic Linguist – AI & TTS",
       "company": "Unifonic",
       "location": "Riyadh, Saudi Arabia",
       "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "sales",
+      "experience_level": "mid",
+      "function": "engineering",
       "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
-      "posted_date": "2026-09-10",
+      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
+      "posted_date": "2026-08-24",
       "source": "recruitee"
     },
     {
@@ -870,20 +884,6 @@
       "source": "workable"
     },
     {
-      "id": "mrsool-6qmhcy",
-      "company_slug": "mrsool",
-      "title": "Senior Accountant",
-      "company": "Mrsool",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "finance",
-      "sector": "Logistics",
-      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "salla-2b76g",
       "company_slug": "salla",
       "title": "Accountant (Shipping or Logistic)",
@@ -926,20 +926,6 @@
       "source": "workable"
     },
     {
-      "id": "salla-mde135",
-      "company_slug": "salla",
-      "title": "Cloud Native Data Ops",
-      "company": "Salla",
-      "location": "Madinah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/salla/j/CC7B11DB9D/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "salla-ocks3v",
       "company_slug": "salla",
       "title": "Data Protection Officer (DPO) - PayLink",
@@ -950,20 +936,6 @@
       "function": "other",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/salla/j/8AD90B7294/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "salla-jm04t0",
-      "company_slug": "salla",
-      "title": "Database Administrator - Tamheer Program",
-      "company": "Salla",
-      "location": "Madinah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "intern",
-      "function": "other",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/salla/j/0BEF7BD0DD/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1066,6 +1038,20 @@
       "source": "workable"
     },
     {
+      "id": "salla-pknzof",
+      "company_slug": "salla",
+      "title": "Senior AI Fullstack Engineer (Typescript & React)",
+      "company": "Salla",
+      "location": "Makkah, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "engineering",
+      "sector": "E-commerce",
+      "apply_url": "https://apply.workable.com/salla/j/625C569F92/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "salla-7prwox",
       "company_slug": "salla",
       "title": "Senior Backend Engineer - PayLink",
@@ -1076,20 +1062,6 @@
       "function": "engineering",
       "sector": "E-commerce",
       "apply_url": "https://apply.workable.com/salla/j/B1DB6B1A8A/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "salla-mk1myi",
-      "company_slug": "salla",
-      "title": "Senior Data Scientist - Salla Platforms Metrics & Analytics",
-      "company": "Salla",
-      "location": "Madinah, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "engineering",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/salla/j/AB2A46514F/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1204,6 +1176,20 @@
       "apply_url": "https://apply.workable.com/syarah/j/BEF3074426/",
       "posted_date": "",
       "source": "workable"
+    },
+    {
+      "id": "tamara-ldt0hl",
+      "company_slug": "tamara",
+      "title": "Quality Assurance Specialist",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5080436101",
+      "posted_date": "2026-12-21",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-dvzhtz",
@@ -1472,17 +1458,17 @@
       "source": "greenhouse"
     },
     {
-      "id": "unifonic-6m1y3i",
+      "id": "unifonic-ltdoib",
       "company_slug": "unifonic",
-      "title": "Part-Time Arabic Linguist – AI & TTS",
+      "title": "Strategic Account Manager",
       "company": "Unifonic",
       "location": "Riyadh, Saudi Arabia",
       "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
+      "experience_level": "senior",
+      "function": "sales",
       "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
-      "posted_date": "2026-08-24",
+      "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
+      "posted_date": "2026-09-10",
       "source": "recruitee"
     }
   ]
