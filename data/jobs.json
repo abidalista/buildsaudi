@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T12:04:00.020Z",
+  "scraped_at": "2026-12-24T12:13:12.066Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -40,6 +40,20 @@
       "function": "sales",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/3500AF9A8B/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "foodics-ts66g7",
+      "company_slug": "foodics",
+      "title": "Forward Deployed Engineer (FDE)",
+      "company": "Foodics",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "Foodtech",
+      "apply_url": "https://apply.workable.com/foodics/j/A165F5C263/",
       "posted_date": "",
       "source": "workable"
     },
@@ -180,20 +194,6 @@
       "function": "engineering",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/10BC1283CE/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-o4on1j",
-      "company_slug": "foodics",
-      "title": "Senior Forward Deployed Engineer (FDE)",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "engineering",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/A165F5C263/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1150,6 +1150,48 @@
       "source": "workable"
     },
     {
+      "id": "tamara-5xkzhk",
+      "company_slug": "tamara",
+      "title": "Collections Operation Associate",
+      "company": "Tamara",
+      "location": "Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "entry",
+      "function": "other",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5074093101",
+      "posted_date": "2026-12-24",
+      "source": "greenhouse"
+    },
+    {
+      "id": "tamara-ldt0hl",
+      "company_slug": "tamara",
+      "title": "Quality Assurance Specialist",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5080436101",
+      "posted_date": "2026-12-24",
+      "source": "greenhouse"
+    },
+    {
+      "id": "tamara-q3s133",
+      "company_slug": "tamara",
+      "title": "Credit Operations Associate",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "entry",
+      "function": "operations",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060315101",
+      "posted_date": "2026-12-23",
+      "source": "greenhouse"
+    },
+    {
       "id": "tamara-27cfwe",
       "company_slug": "tamara",
       "title": "Trust & Safety Team Lead",
@@ -1178,20 +1220,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-5xkzhk",
-      "company_slug": "tamara",
-      "title": "Collections Operation Associate",
-      "company": "Tamara",
-      "location": "Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5074093101",
-      "posted_date": "2026-12-22",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-fk47yf",
       "company_slug": "tamara",
       "title": "Collections Operations Lead",
@@ -1216,20 +1244,6 @@
       "function": "other",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5085172101",
-      "posted_date": "2026-12-22",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-ldt0hl",
-      "company_slug": "tamara",
-      "title": "Quality Assurance Specialist",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5080436101",
       "posted_date": "2026-12-22",
       "source": "greenhouse"
     },
@@ -1300,20 +1314,6 @@
       "function": "other",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060265101",
-      "posted_date": "2026-12-16",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-q3s133",
-      "company_slug": "tamara",
-      "title": "Credit Operations Associate",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "operations",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060315101",
       "posted_date": "2026-12-16",
       "source": "greenhouse"
     },
