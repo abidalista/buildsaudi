@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T11:30:47.670Z",
+  "scraped_at": "2026-12-27T11:39:30.166Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -282,6 +282,34 @@
       "source": "workable"
     },
     {
+      "id": "gathern-qzu6ec",
+      "company_slug": "gathern",
+      "title": "Tamheer Opportunity (Human Capital)",
+      "company": "Gathern",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "intern",
+      "function": "other",
+      "sector": "E-commerce",
+      "apply_url": "https://apply.workable.com/gathern/j/9F5C5DCA5C/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "gathern-25w1um",
+      "company_slug": "gathern",
+      "title": "Tamheer Opportunity (Legal)",
+      "company": "Gathern",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "intern",
+      "function": "other",
+      "sector": "E-commerce",
+      "apply_url": "https://apply.workable.com/gathern/j/9BD0E2A780/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "unifonic-r4m7v9",
       "company_slug": "unifonic",
       "title": "Senior Compliance Specialist",
@@ -308,20 +336,6 @@
       "apply_url": "https://jobs.ashbyhq.com/LeanTech/c91018c7-8c82-4c05-83e3-821ae9ade49c",
       "posted_date": "2026-11-19",
       "source": "ashby"
-    },
-    {
-      "id": "mrsool-6qmhcy",
-      "company_slug": "mrsool",
-      "title": "Senior Accountant",
-      "company": "Mrsool",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "finance",
-      "sector": "Logistics",
-      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
-      "posted_date": "",
-      "source": "workable"
     },
     {
       "id": "unifonic-nudxcl",
@@ -364,20 +378,6 @@
       "apply_url": "https://jobs.ashbyhq.com/LeanTech/b32337e5-d3a0-4f35-be2a-b2646a86c7c1",
       "posted_date": "2026-09-10",
       "source": "ashby"
-    },
-    {
-      "id": "unifonic-ltdoib",
-      "company_slug": "unifonic",
-      "title": "Strategic Account Manager",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "sales",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
-      "posted_date": "2026-09-10",
-      "source": "recruitee"
     },
     {
       "id": "jisr-vyb4gz",
@@ -856,6 +856,34 @@
       "source": "workable"
     },
     {
+      "id": "mrsool-g6hd8n",
+      "company_slug": "mrsool",
+      "title": "Representative, Customer Care",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "operations",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/29356C93C5/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
+      "id": "mrsool-6qmhcy",
+      "company_slug": "mrsool",
+      "title": "Senior Accountant",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "finance",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/BCBF25CAE2/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "salla-2b76g",
       "company_slug": "salla",
       "title": "Accountant (Shipping or Logistic)",
@@ -1160,7 +1188,7 @@
       "function": "other",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5074093101",
-      "posted_date": "2026-12-24",
+      "posted_date": "2026-12-26",
       "source": "greenhouse"
     },
     {
@@ -1456,6 +1484,20 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101",
       "posted_date": "2026-10-12",
       "source": "greenhouse"
+    },
+    {
+      "id": "unifonic-ltdoib",
+      "company_slug": "unifonic",
+      "title": "Strategic Account Manager",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "sales",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
+      "posted_date": "2026-09-10",
+      "source": "recruitee"
     },
     {
       "id": "unifonic-6m1y3i",
