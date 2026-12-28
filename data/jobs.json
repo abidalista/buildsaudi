@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27T11:39:30.166Z",
+  "scraped_at": "2026-12-28T13:59:18.639Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -68,20 +68,6 @@
       "function": "engineering",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/2D5D1B3E03/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-auuyx5",
-      "company_slug": "foodics",
-      "title": "Head of Marketing",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "marketing",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/D2EC248EF8/",
       "posted_date": "",
       "source": "workable"
     },
@@ -502,20 +488,6 @@
       "function": "engineering",
       "sector": "AI",
       "apply_url": "https://apply.workable.com/lucidya/j/7B69D1C416/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "lucidya-gyntee",
-      "company_slug": "lucidya",
-      "title": "AI Tech Lead",
-      "company": "Lucidya",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "engineering",
-      "sector": "AI",
-      "apply_url": "https://apply.workable.com/lucidya/j/22AEF7E88E/",
       "posted_date": "",
       "source": "workable"
     },
