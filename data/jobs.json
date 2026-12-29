@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T13:59:18.639Z",
+  "scraped_at": "2026-12-29T13:23:17.818Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -335,20 +335,6 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/senior-treasury-specialist",
       "posted_date": "2026-11-10",
-      "source": "recruitee"
-    },
-    {
-      "id": "unifonic-iecyrk",
-      "company_slug": "unifonic",
-      "title": "Infrastructure Engineering Manager",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
-      "posted_date": "2026-10-29",
       "source": "recruitee"
     },
     {
@@ -1094,20 +1080,6 @@
       "source": "workable"
     },
     {
-      "id": "syarah-i9a828",
-      "company_slug": "syarah",
-      "title": "Auctions & Wholesale Sales Officer",
-      "company": "Syarah",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "sales",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/syarah/j/6BB30EC062/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "syarah-mgyjxb",
       "company_slug": "syarah",
       "title": "Executive Assistant to the Chief Executive Officer",
@@ -1136,18 +1108,18 @@
       "source": "workable"
     },
     {
-      "id": "syarah-f17bdw",
-      "company_slug": "syarah",
-      "title": "IT Helpdesk Specialist",
-      "company": "Syarah",
+      "id": "tamara-dvzhtz",
+      "company_slug": "tamara",
+      "title": "Customer Care Advisor (Tamheer)",
+      "company": "Tamara",
       "location": "Riyadh, Saudi Arabia",
       "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "E-commerce",
-      "apply_url": "https://apply.workable.com/syarah/j/BEF3074426/",
-      "posted_date": "",
-      "source": "workable"
+      "experience_level": "intern",
+      "function": "operations",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4939592101",
+      "posted_date": "2026-12-29",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-5xkzhk",
@@ -1262,20 +1234,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-dvzhtz",
-      "company_slug": "tamara",
-      "title": "Customer Care Advisor (Tamheer)",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "intern",
-      "function": "operations",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4939592101",
-      "posted_date": "2026-12-20",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-481sx9",
       "company_slug": "tamara",
       "title": "Trust & Safety Investigator",
@@ -1286,20 +1244,6 @@
       "function": "other",
       "sector": "Fintech",
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060261101",
-      "posted_date": "2026-12-17",
-      "source": "greenhouse"
-    },
-    {
-      "id": "tamara-yri3vg",
-      "company_slug": "tamara",
-      "title": "Trust & Safety Quality Analyst",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "other",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5060271101",
       "posted_date": "2026-12-17",
       "source": "greenhouse"
     },
@@ -1428,6 +1372,20 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4805287101",
       "posted_date": "2026-11-02",
       "source": "greenhouse"
+    },
+    {
+      "id": "unifonic-iecyrk",
+      "company_slug": "unifonic",
+      "title": "Infrastructure Engineering Manager",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
+      "posted_date": "2026-10-29",
+      "source": "recruitee"
     },
     {
       "id": "tamara-v06fgz",
