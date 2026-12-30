@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T13:23:17.818Z",
+  "scraped_at": "2026-12-30T12:38:39.321Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -54,20 +54,6 @@
       "function": "engineering",
       "sector": "Foodtech",
       "apply_url": "https://apply.workable.com/foodics/j/A165F5C263/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "foodics-zdkpip",
-      "company_slug": "foodics",
-      "title": "Global Cybersecurity GRC Manager",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "engineering",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/2D5D1B3E03/",
       "posted_date": "",
       "source": "workable"
     },
@@ -335,6 +321,20 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/senior-treasury-specialist",
       "posted_date": "2026-11-10",
+      "source": "recruitee"
+    },
+    {
+      "id": "unifonic-iecyrk",
+      "company_slug": "unifonic",
+      "title": "Infrastructure Engineering Manager",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "other",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
+      "posted_date": "2026-10-29",
       "source": "recruitee"
     },
     {
@@ -1220,20 +1220,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-dv6r0y",
-      "company_slug": "tamara",
-      "title": "Associate Product Designer - Builders Program",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "entry",
-      "function": "design",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5027483101",
-      "posted_date": "2026-12-21",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-481sx9",
       "company_slug": "tamara",
       "title": "Trust & Safety Investigator",
@@ -1318,20 +1304,6 @@
       "source": "greenhouse"
     },
     {
-      "id": "tamara-37jczb",
-      "company_slug": "tamara",
-      "title": "Senior Product Manager - LMS",
-      "company": "Tamara",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "product",
-      "sector": "Fintech",
-      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4999809101",
-      "posted_date": "2026-12-07",
-      "source": "greenhouse"
-    },
-    {
       "id": "tamara-o1fjhe",
       "company_slug": "tamara",
       "title": "Senior Product Manager - Card Issuance",
@@ -1372,20 +1344,6 @@
       "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4805287101",
       "posted_date": "2026-11-02",
       "source": "greenhouse"
-    },
-    {
-      "id": "unifonic-iecyrk",
-      "company_slug": "unifonic",
-      "title": "Infrastructure Engineering Manager",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2",
-      "posted_date": "2026-10-29",
-      "source": "recruitee"
     },
     {
       "id": "tamara-v06fgz",
