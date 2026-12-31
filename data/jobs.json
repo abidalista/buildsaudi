@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T12:38:39.321Z",
+  "scraped_at": "2026-12-31T12:55:46.645Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -1106,6 +1106,34 @@
       "apply_url": "https://apply.workable.com/syarah/j/F85D285030/",
       "posted_date": "",
       "source": "workable"
+    },
+    {
+      "id": "tamara-bge12r",
+      "company_slug": "tamara",
+      "title": "Senior Product Engineer - Backend",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "senior",
+      "function": "engineering",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4784971101",
+      "posted_date": "2026-12-31",
+      "source": "greenhouse"
+    },
+    {
+      "id": "tamara-3p4ahv",
+      "company_slug": "tamara",
+      "title": "Trust & Safety Quality Analyst",
+      "company": "Tamara",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "other",
+      "sector": "Fintech",
+      "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4996307101",
+      "posted_date": "2026-12-30",
+      "source": "greenhouse"
     },
     {
       "id": "tamara-dvzhtz",
