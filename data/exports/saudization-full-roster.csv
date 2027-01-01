@@ -1,0 +1,145 @@
+﻿slug,company,displayName,peopleCounted,saudi,notSaudi,review,percent,bucket,published,rangeLow,rangeHigh,rosterSize,rosterCoverage,partialRoster
+ayen,AYEN,AYEN,120,64,48,8,57.1,50-70,true,53.3,60.0,106,complete,false
+abwab-ai,Abwab.ai,Abwab.ai,31,7,24,0,22.6,below-30,true,22.6,22.6,30,complete,false
+aec,Advanced Electronics Company,Advanced Electronics Company,2257,1438,614,205,70.1,70-plus,true,63.7,72.8,2264,complete,false
+algooru,AlGooru,AlGooru,110,25,77,8,24.5,below-30,true,22.7,30.0,108,complete,false
+alat,Alat,Alat,200,109,83,8,56.8,50-70,true,54.5,58.5,201,complete,false
+aramco-digital,Aramco Digital,Aramco Digital,294,161,121,12,57.1,50-70,true,54.8,58.8,291,complete,false
+arat,Arat Capital,Arat Capital,39,15,16,8,48.4,30-50,true,38.5,59.0,28,complete,false
+audiom,Audiom,Audiom,20,9,9,2,50.0,50-70,true,45.0,55.0,15,complete,false
+aumet,Aumet,Aumet,124,24,100,0,19.4,below-30,true,19.4,19.4,119,complete,false
+aya,Aya,Aya,53,27,24,2,52.9,50-70,true,50.9,54.7,36,complete,false
+ballurh,Ballurh,Ballurh,6,5,1,0,83.3,70-plus,true,83.3,83.3,0,unverified,false
+bynow,Bynow,Bynow,7,1,6,0,14.3,below-30,true,14.3,14.3,8,partial,true
+carwah,CARWAH,CARWAH,57,19,30,8,38.8,30-50,true,33.3,47.4,52,complete,false
+caly,Caly,Caly,14,11,2,1,84.6,70-plus,true,78.6,85.7,10,complete,false
+ceer,Ceer Motors,Ceer Motors,1676,511,1092,73,31.9,30-50,true,30.5,34.8,1676,complete,false
+center3,Center3,Center3,378,251,114,13,68.8,50-70,true,66.4,69.8,372,complete,false
+classera,Classera,Classera,317,71,235,11,23.2,below-30,true,22.4,25.9,314,complete,false
+cognna,Cognna,Cognna,60,30,28,2,51.7,50-70,true,50.0,53.3,60,complete,false
+cycls,Cycls,Cycls,13,6,6,1,50.0,50-70,true,46.2,53.8,8,complete,false
+d360,D360 Bank,D360 Bank,406,265,125,16,67.9,50-70,true,65.3,69.2,398,complete,false
+dhimam,Dhimam,Dhimam,7,5,2,0,71.4,70-plus,true,71.4,71.4,4,complete,false
+doos,Doos,Doos,43,23,17,3,57.5,50-70,true,53.5,60.5,39,complete,false
+edama,Edama,Edama,20,13,6,1,68.4,50-70,true,65.0,70.0,18,complete,false
+ejari,Ejari,Ejari,57,35,13,9,72.9,70-plus,true,61.4,77.2,45,complete,false
+runelements,Elements,Elements,16,5,11,0,31.2,30-50,true,31.3,31.3,6,complete,false
+entropy,Entropy,Entropy,45,39,6,0,86.7,70-plus,true,86.7,86.7,33,complete,false
+erad,Erad,Erad,46,12,32,2,27.3,below-30,true,26.1,30.4,50,complete,false
+ertikaz-solutions,Ertikaz Solutions,Ertikaz Solutions,28,19,8,1,70.4,70-plus,true,67.9,71.4,15,complete,false
+fahes,Fahes,Fahes,18,6,11,1,35.3,30-50,true,33.3,38.9,14,complete,false
+falconviz,FalconViz,FalconViz,57,35,18,4,66.0,50-70,true,61.4,68.4,59,complete,false
+firnas,Firnas,Firnas,7,3,4,0,42.9,30-50,true,42.9,42.9,7,complete,false
+foodics,Foodics,Foodics,751,305,424,22,41.8,30-50,true,40.6,43.5,755,complete,false
+gathern,Gathern,Gathern,159,96,55,8,63.6,50-70,true,60.4,65.4,162,complete,false
+glamera,Glamera,Glamera,67,12,54,1,18.2,below-30,true,17.9,19.4,58,complete,false
+governata,Governata,Governata,13,6,7,0,46.2,30-50,true,46.2,46.2,13,complete,false
+hala,HALA,HALA,465,227,202,36,52.9,50-70,true,48.8,56.6,468,complete,false
+halo-media,Halo,Halo,34,3,31,0,8.8,below-30,true,8.8,8.8,31,complete,false
+hazen,Hazen.ai,Hazen.ai,37,16,21,0,43.2,30-50,true,43.2,43.2,37,complete,false
+hudhud-ai,Hudhud AI,Hudhud AI,4,2,2,0,50.0,50-70,true,50.0,50.0,3,complete,false
+humain,Humain,Humain,520,349,146,25,70.5,70-plus,true,67.1,71.9,527,complete,false
+isnaad,ISNAAD,ISNAAD,39,10,29,0,25.6,below-30,true,25.6,25.6,26,complete,false
+intella-ai,Intella,Intella,85,17,68,0,20.0,below-30,true,20.0,20.0,85,complete,false
+intelmatix,Intelmatix,Intelmatix,48,22,24,2,47.8,30-50,true,45.8,50.0,47,complete,false
+jahez,Jahez,Jahez,19,6,10,3,37.5,30-50,true,31.6,47.4,5,complete,false
+jisr,Jisr,Jisr,326,128,185,13,40.9,30-50,true,39.3,43.3,327,complete,false
+kliq,KLIQ,KLIQ,12,4,7,1,36.4,30-50,true,33.3,41.7,12,complete,false
+labayh,Labayh,Labayh,232,159,51,22,75.7,70-plus,true,68.5,78.0,231,complete,false
+lean-technologies,Lean Technologies,Lean Technologies,155,34,120,1,22.1,below-30,true,21.9,22.6,150,complete,false
+leejak,Leejak,Leejak,44,10,30,4,25.0,below-30,true,22.7,31.8,28,complete,false
+lendo,Lendo,Lendo,129,56,65,8,46.3,30-50,true,43.4,49.6,119,complete,false
+livedin,Livedin,Livedin,25,4,21,0,16.0,below-30,true,16.0,16.0,22,complete,false
+lucidya,Lucidya,Lucidya,271,115,148,8,43.7,30-50,true,42.4,45.4,266,complete,false
+mawj-ai,Mawj.ai,Mawj.ai,14,12,2,0,85.7,70-plus,true,85.7,85.7,14,complete,false
+merit-incentives,Merit Incentives,Merit Incentives,103,20,82,1,19.6,below-30,true,19.4,20.4,101,complete,false
+mismar,MisMar,MisMar,126,85,36,5,70.2,70-plus,true,67.5,71.4,111,complete,false
+mnzl,Mnzil,Mnzil,33,5,28,0,15.2,below-30,true,15.2,15.2,18,complete,false
+motery,Motory,Motory,73,21,51,1,29.2,below-30,true,28.8,30.1,73,complete,false
+mozn,Mozn,Mozn,323,158,150,15,51.3,50-70,true,48.9,53.6,325,complete,false
+mrsool,Mrsool,Mrsool,1299,448,445,406,50.2,50-70,true,34.5,65.7,1302,complete,false
+nana,NANA,NANA,560,173,320,67,35.1,30-50,true,30.9,42.9,573,complete,false
+nabt,Nabt,Nabt,35,18,13,4,58.1,50-70,true,51.4,62.9,10,complete,false
+neo-space,Neo Space Group,Neo Space Group,157,106,45,6,70.2,70-plus,true,67.5,71.3,157,complete,false
+newera-ai,Newera.ai,Newera.ai,10,7,3,0,70.0,70-plus,true,70.0,70.0,8,complete,false
+ninja,Ninja,Ninja,897,424,403,70,51.3,50-70,true,47.3,55.1,903,complete,false
+nitx,Nitx,Nitx,27,17,8,2,68.0,50-70,true,63.0,70.4,27,complete,false
+noon-academy,Noon Academy,Noon Academy,8,3,5,0,37.5,30-50,true,37.5,37.5,0,unverified,false
+nqoodlet,Nqoodlet,Nqoodlet,25,9,15,1,37.5,30-50,true,36.0,40.0,25,complete,false
+nua-security,Nua Security,Nua Security,22,13,8,1,61.9,50-70,true,59.1,63.6,18,complete,false
+nugttah,Nugttah,Nugttah,53,36,13,4,73.5,70-plus,true,67.9,75.5,38,complete,false
+nuzul,Nuzul,Nuzul,27,13,13,1,50.0,50-70,true,48.1,51.9,9,complete,false
+oto,OTO,OTO,151,18,130,3,12.2,below-30,true,11.9,13.9,138,complete,false
+omniful,Omniful,Omniful,57,3,54,0,5.3,below-30,true,5.3,5.3,58,complete,false
+oqood,Oqood,Oqood,7,2,4,1,33.3,30-50,true,28.6,42.9,0,unverified,false
+oumla,Oumla,Oumla,22,14,8,0,63.6,50-70,true,63.6,63.6,21,complete,false
+proven-robotics,PROVEN Robotics,PROVEN Robotics,4,0,4,0,0.0,below-30,true,0.0,0.0,3,complete,false
+paytabs,PayTabs Global,PayTabs Global,147,25,116,6,17.7,below-30,true,17.0,21.1,141,complete,false
+penny,Penny,Penny,60,22,36,2,37.9,30-50,true,36.7,40.0,58,complete,false
+petroapp,PetroApp,PetroApp,189,97,83,9,53.9,50-70,true,51.3,56.1,186,complete,false
+picship,Picship,Picship,39,9,29,1,23.7,below-30,true,23.1,25.6,24,complete,false
+qawafel,Qawafel,Qawafel,57,27,26,4,50.9,50-70,true,47.4,54.4,47,complete,false
+rasmal,RasMal,RasMal,11,0,11,0,0.0,below-30,true,0.0,0.0,9,complete,false
+rasan,Rasan,Rasan,5,0,5,0,0.0,below-30,true,0.0,0.0,3,complete,false
+rased,Rased,Rased,16,7,9,0,43.8,30-50,true,43.8,43.8,15,complete,false
+rela,Rela,Rela,10,9,0,1,100.0,70-plus,true,90.0,100.0,5,complete,false
+rewaa,Rewaa,Rewaa,361,186,159,16,53.9,50-70,true,51.5,56.0,359,complete,false
+riyadh-air,Riyadh Air,Riyadh Air,1102,322,682,98,32.1,30-50,true,29.2,38.1,1101,complete,false
+riyadh-dynamics,Riyadh Dynamics,Riyadh Dynamics,3,2,1,0,66.7,50-70,true,66.7,66.7,3,complete,false
+rize,Rize,Rize,74,44,28,2,61.1,50-70,true,59.5,62.2,55,complete,false
+robonito,Robonito,Robonito,15,2,13,0,13.3,below-30,true,13.3,13.3,14,complete,false
+spoilz,SPOILZ,SPOILZ,16,7,8,1,46.7,30-50,true,43.8,50.0,17,complete,false
+stamp,STAMP,STAMP,15,8,7,0,53.3,50-70,true,53.3,53.3,13,complete,false
+stc-pay,STC Bank,STC Bank,752,548,163,41,77.1,70-plus,true,72.9,78.3,751,complete,false
+stc-solutions,STC Solutions,STC Solutions,25,2,23,0,8.0,below-30,true,8.0,8.0,20,complete,false
+sahl-ai,Sahl.ai,Sahl.ai,20,4,15,1,21.1,below-30,true,20.0,25.0,13,complete,false
+salla,Salla,Salla,617,323,248,46,56.6,50-70,true,52.4,59.8,617,complete,false
+sarj-ai,Sarj AI,Sarj AI,32,15,15,2,50.0,50-70,true,46.9,53.1,32,complete,false
+sary,Sary,Sary,199,68,117,14,36.8,30-50,true,34.2,41.2,185,complete,false
+sawt,Sawt,Sawt,32,21,11,0,65.6,50-70,true,65.6,65.6,22,complete,false
+shaffra,Shaffra,Shaffra,36,6,30,0,16.7,below-30,true,16.7,16.7,29,complete,false
+shiftat,Shiftat,Shiftat,17,8,6,3,57.1,50-70,true,47.1,64.7,15,complete,false
+sifi,SiFi,SiFi,98,45,46,7,49.5,30-50,true,45.9,53.1,101,complete,false
+sighti,Sighti.ai,Sighti.ai,12,3,9,0,25.0,below-30,true,25.0,25.0,2,complete,false
+signit,Signit,Signit,57,17,38,2,30.9,30-50,true,29.8,33.3,54,complete,false
+sindbad-tech,Sindbad.Tech,Sindbad.Tech,10,5,4,1,55.6,50-70,true,50.0,60.0,8,complete,false
+sirdab,Sirdab,Sirdab,45,22,20,3,52.4,50-70,true,48.9,55.6,43,complete,false
+solidrange,Solidrange,Solidrange,17,9,7,1,56.2,50-70,true,52.9,58.8,17,complete,false
+soum,Soum,Soum,95,34,58,3,37.0,30-50,true,35.8,38.9,97,complete,false
+stitch-sa,Stitch,Stitch,141,16,125,0,11.3,below-30,true,11.3,11.3,132,complete,false
+suplift,Suplift,Suplift,37,13,16,8,44.8,30-50,true,35.1,56.8,19,complete,false
+supplai,Supplai,Supplai,3,0,3,0,0.0,below-30,true,0.0,0.0,3,complete,false
+sweater,Sweater,Sweater,67,36,25,6,59.0,50-70,true,53.7,62.7,51,complete,false
+syarah,Syarah,Syarah,498,105,354,39,22.9,below-30,true,21.1,28.9,495,complete,false
+tabsense,TABsense,TABsense,73,24,47,2,33.8,30-50,true,32.9,35.6,73,complete,false
+talmal,TalMal,TalMal,8,6,1,1,85.7,70-plus,true,75.0,87.5,3,complete,false
+tamam,Tamam,Tamam,165,82,74,9,52.6,50-70,true,49.7,55.2,161,complete,false
+tamara,Tamara,Tamara,1006,381,599,26,38.9,30-50,true,37.9,40.5,1006,complete,false
+telfaz11,Telfaz11,Telfaz11,49,31,12,6,72.1,70-plus,true,63.3,75.5,49,complete,false
+telgani,Telgani,Telgani,70,29,37,4,43.9,30-50,true,41.4,47.1,59,complete,false
+thmanyah,Thmanyah,Thmanyah,283,181,74,28,71.0,70-plus,true,64.0,73.9,286,complete,false
+torod,Torod,Torod,41,23,13,5,63.9,50-70,true,56.1,68.3,38,complete,false
+tweeq,Tweeq,Tweeq,48,26,16,6,61.9,50-70,true,54.2,66.7,47,complete,false
+umx-studio,UMX Studio,UMX Studio,72,10,58,4,14.7,below-30,true,13.9,19.4,65,complete,false
+unifonic,Unifonic,Unifonic,415,101,302,12,25.1,below-30,true,24.3,27.2,405,complete,false
+velents,Velents.ai,Velents.ai,59,20,39,0,33.9,30-50,true,33.9,33.9,54,complete,false
+vuz,Vuz,Vuz,69,12,56,1,17.6,below-30,true,17.4,18.8,68,complete,false
+whj,WHJ,WHJ,7,5,2,0,71.4,70-plus,true,71.4,71.4,3,complete,false
+wakecap,WakeCap,WakeCap,97,26,70,1,27.1,below-30,true,26.8,27.8,93,complete,false
+whitehelmet,WhiteHelmet,WhiteHelmet,51,22,27,2,44.9,30-50,true,43.1,47.1,38,complete,false
+yamm,Yamm,Yamm,28,17,10,1,63.0,50-70,true,60.7,64.3,15,complete,false
+zid,Zid,Zid,376,206,148,22,58.2,50-70,true,54.8,60.6,387,complete,false
+dphish,dPhish,dPhish,41,8,33,0,19.5,below-30,true,19.5,19.5,34,complete,false
+cranl,Cranl,Cranl,3,3,0,0,100.0,70-plus,true,100.0,100.0,1,complete,false
+deep-sa,DEEP.SA,DEEP.SA,1,0,1,0,,,false,,,1,complete,false
+gbt,GBT (GulfBoost),GBT (GulfBoost),3,2,1,0,66.7,50-70,true,66.7,66.7,2,complete,false
+jaree,Jaree,Jaree,5,4,1,0,80.0,70-plus,true,80.0,80.0,5,complete,false
+jdar,Jdar,Jdar,2,2,0,0,,,false,,,2,complete,false
+juthor,Juthor,Juthor,16,8,8,0,50.0,50-70,true,50.0,50.0,13,complete,false
+nayla,NAYLA,NAYLA,26,22,2,2,91.7,70-plus,true,84.6,92.3,26,complete,false
+safqah,Safqah Capital,Safqah Capital,1,0,1,0,,,false,,,1,complete,false
+trubuild,TruBuild,TruBuild,1,0,1,0,,,false,,,1,complete,false
+wittify,Wittify.ai,Wittify.ai,1,0,1,0,,,false,,,1,complete,false
+rime,RIME,RIME,21,12,7,2,63.2,50-70,true,57.1,66.7,16,complete,false
+string-tech,String,String,25,6,19,0,24.0,below-30,true,24.0,24.0,26,complete,false
+cura,Cura,Cura,1,0,1,0,,,false,,,0,unverified,false
