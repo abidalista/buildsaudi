@@ -1,11 +1,10 @@
-// Saudization figures recomputed 6 Dec 2026 with the org-id company matcher.
-// Source of truth: saudization-decider docs/company-figures.md (commit c9bf08b).
-// Every earlier figure was produced by a slug-only matcher that dropped real
-// employees, so nothing here was carried forward from a previous run.
+// Saudization figures from the full-roster company aggregates.
+// Source of truth: data/company-statistics.json.
 //
-// A figure is Saudi / (Saudi + not) over the people visible on LinkedIn. The low/high
-// band counts the undecided middle as all not, then all Saudi. A company with fewer
-// than three people has no publishable percentage and is marked too-few-samples.
+// A figure is Saudi / (Saudi + not) over the counted roster. Review is excluded
+// from the ratio. The low/high band counts review as all not, then all Saudi.
+// A company with fewer than three decided people has no publishable percentage
+// and is marked too-few-samples.
 
 import statistics from "@/data/company-statistics.json"
 
