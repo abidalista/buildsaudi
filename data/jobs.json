@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T12:55:46.645Z",
+  "scraped_at": "2027-01-01T13:28:44.071Z",
   "jobs": [
     {
       "id": "foodics-kgooc7",
@@ -184,20 +184,6 @@
       "source": "workable"
     },
     {
-      "id": "foodics-xc1z03",
-      "company_slug": "foodics",
-      "title": "VP of FP&A and Investor Relations",
-      "company": "Foodics",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "senior",
-      "function": "other",
-      "sector": "Foodtech",
-      "apply_url": "https://apply.workable.com/foodics/j/26D2DC803F/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
       "id": "gathern-gxd07a",
       "company_slug": "gathern",
       "title": "Director of Growth",
@@ -310,6 +296,20 @@
       "source": "ashby"
     },
     {
+      "id": "mrsool-g6hd8n",
+      "company_slug": "mrsool",
+      "title": "Representative, Customer Care",
+      "company": "Mrsool",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "operations",
+      "sector": "Logistics",
+      "apply_url": "https://apply.workable.com/mrsool-3/j/29356C93C5/",
+      "posted_date": "",
+      "source": "workable"
+    },
+    {
       "id": "unifonic-nudxcl",
       "company_slug": "unifonic",
       "title": "Senior Treasury Specialist",
@@ -350,6 +350,20 @@
       "apply_url": "https://jobs.ashbyhq.com/LeanTech/b32337e5-d3a0-4f35-be2a-b2646a86c7c1",
       "posted_date": "2026-09-10",
       "source": "ashby"
+    },
+    {
+      "id": "unifonic-6m1y3i",
+      "company_slug": "unifonic",
+      "title": "Part-Time Arabic Linguist – AI & TTS",
+      "company": "Unifonic",
+      "location": "Riyadh, Saudi Arabia",
+      "job_type": "Full-time",
+      "experience_level": "mid",
+      "function": "engineering",
+      "sector": "AI",
+      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
+      "posted_date": "2026-08-24",
+      "source": "recruitee"
     },
     {
       "id": "jisr-vyb4gz",
@@ -810,20 +824,6 @@
       "function": "people",
       "sector": "AI",
       "apply_url": "https://apply.workable.com/lucidya/j/840F54D259/",
-      "posted_date": "",
-      "source": "workable"
-    },
-    {
-      "id": "mrsool-g6hd8n",
-      "company_slug": "mrsool",
-      "title": "Representative, Customer Care",
-      "company": "Mrsool",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "operations",
-      "sector": "Logistics",
-      "apply_url": "https://apply.workable.com/mrsool-3/j/29356C93C5/",
       "posted_date": "",
       "source": "workable"
     },
@@ -1413,20 +1413,6 @@
       "sector": "AI",
       "apply_url": "https://jobs.unifonic.com/o/strategic-account-manager",
       "posted_date": "2026-09-10",
-      "source": "recruitee"
-    },
-    {
-      "id": "unifonic-6m1y3i",
-      "company_slug": "unifonic",
-      "title": "Part-Time Arabic Linguist – AI & TTS",
-      "company": "Unifonic",
-      "location": "Riyadh, Saudi Arabia",
-      "job_type": "Full-time",
-      "experience_level": "mid",
-      "function": "engineering",
-      "sector": "AI",
-      "apply_url": "https://jobs.unifonic.com/o/part-time-arabic-linguist-ai-tts",
-      "posted_date": "2026-08-24",
       "source": "recruitee"
     }
   ]
